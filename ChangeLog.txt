@@ -1,0 +1,25 @@
+1.2022.294.1253 - Auftragsbearbeitung - Zeiteingabe: fehlender Mitarbeitername kann jetzt eingetragen werden, bei Zuschlägen gibt es jetzt keine Doppelbuchungswarnung mehr.
+1.2022.291.1231 - Auftragsbearbeitung-Zeiteingabe: Fehler in SQL-Query behoben.
+1.2022.291.0926 - Umstellung auf x64 only.
+1.2022.290.1320 - XLSX-Export: Faktorenexport geändert.
+1.2022.271.1825 - Auftragsbearbeitung: Fehler behoben.
+1.2022.258.1301 - Fehler beim Laden der Listen behoben.
+1.2022.257.1627 - XLSX-Export: Speicherpfad korrigiert.
+1.2022.256.1920 - Dienstleistungsabrechnung mit WACKER auf xlsx umgestellt.
+1.2021.33.1830 - Digitale Signatur kann jetzt wieder Graphic.
+1.2021.33.0246 - Editieren eines Regieeintrags lieferte falsches Datum zurück.
+1.2021.26.0315 - CrashReporter eingebaut (silent), KW wurde teils falsch berechnet, für diverse RegistryWerte Defaultwerte gesetzt, RegHive auf durchgehend variabel geändert.
+1.2021.18.0427 - Update verschiedener Systemkomponenten, 
+1.2021.18.0427 - Fehler bei der Signaturverarbeitung behoben, 
+1.2021.18.0427 - Lizenzprüfung erkannte ungültige oder gesperrte Lizenzen nicht, 
+1.2021.18.0427 - Programm beendete sich nicht immer richtig, 
+1.2021.18.0427 - <Wacker-Best-Nr.> in <Best-Nr.> umbenannt, 
+1.2021.18.0427 - Warnmeldung, wenn blank.pdf nicht erstellt werden kann, 
+1.2021.18.0427 - Datumsfehler bei der Materialeingabe behoben. 
+1.2021.18.0427 - Neu: Bei Programmstart Prüfung auf Schreib/Lese-Berechtigungen im Filesystem und Registry.
+1.2020.91.1541 - Mehrere kleine Bugs beseitigt.
+1.2020.43.1950 - Materialverwaltung ==> Preisänderung
+1.2020.13.1854 - Materialliste: optische Verdeutlichungen
+1.2020.12.2244 - Globale Preisänderung wurde nicht gespeichert.
+1.2019.351.1740 - Minor changes
+

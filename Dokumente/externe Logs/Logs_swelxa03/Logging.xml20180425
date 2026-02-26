@@ -1,0 +1,37 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1524665932033" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="452" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1524665934919" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Cannot access a disposed object.
+Object name: 'WebBrowser'.
+Message: 	Cannot access a disposed object.
+Object name: 'WebBrowser'.
+Routine übergeben: 	frmMain_Load
+Routine ermittelt Name: 	get_AxIWebBrowser2
+Routine ermittelt Modul: 	System.Windows.Forms.dll
+Quelle: 	System.Windows.Forms
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Cannot access a disposed object.
+Object name: 'WebBrowser'.
+============================================
+
+Message: 
+at  IWebBrowser2 get_AxIWebBrowser2() line 0 column 0 
+at  System.Windows.Forms.HtmlDocument get_Document() line 0 column 0 
+at  Void set_BodyHtml(System.String) line 0 column 0 
+at F:\ProStruktura\frmMain.vb Void frmMain_Load(System.Object, System.EventArgs) line 591 column 13 
+
+============================================
+
+StackTrace: 
+   at System.Windows.Forms.WebBrowser.get_AxIWebBrowser2()
+   at System.Windows.Forms.WebBrowser.get_Document()
+   at LiveSwitch.TextControl.Editor.set_BodyHtml(String value)
+   at ProStruktura.frmMain.frmMain_Load(Object sender, EventArgs e) in F:\ProStruktura\frmMain.vb:line 591
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>

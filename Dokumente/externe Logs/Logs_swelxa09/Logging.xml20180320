@@ -1,0 +1,33 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1521522795643" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="370" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1521522800316" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="543" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1521575120411" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="369" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1521575125171" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="542" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1521576042064" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	LoadCustomerData
+Routine ermittelt Name: 	LoadCustomerData
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Zeile: 	2340
+
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at F:\ProStruktura\frmMain.vb Void LoadCustomerData() line 2340 column 17 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.LoadCustomerData() in F:\ProStruktura\frmMain.vb:line 2340
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="86" /></log4j:event>

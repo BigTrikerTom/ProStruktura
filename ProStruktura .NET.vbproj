@@ -1,0 +1,1040 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86.v8-xfa.props" Condition="Exists('packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86.v8-xfa.props')" />
+  <Import Project="packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props" Condition="Exists('packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <SuppressNETCoreSdkPreviewMessage>true</SuppressNETCoreSdkPreviewMessage>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+    <AssemblyVersion>1.2025.204.4</AssemblyVersion>
+    <ProjectGuid>{3023C7F7-A46D-457D-AC4F-4A1644E7C0D5}</ProjectGuid>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>On</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>Off</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Data_2_32.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>Sub Main</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace>ProStruktura</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <WarningLevel>1</WarningLevel>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <WarningsAsErrors>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</WarningsAsErrors>
+    <CodeAnalysisIgnoreGeneratedCode>false</CodeAnalysisIgnoreGeneratedCode>
+    <CodeAnalysisRuleSet>..\Toms_RuleSet.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <DebugSymbols>false</DebugSymbols>
+    <DefineTrace>false</DefineTrace>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <Optimize>true</Optimize>
+    <WarningLevel>1</WarningLevel>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugType>none</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <WarningsAsErrors>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036</WarningsAsErrors>
+    <GenerateSerializationAssemblies>Off</GenerateSerializationAssemblies>
+    <CodeAnalysisRuleSet>ProStruktura.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ADFScanner">
+      <HintPath>.\ADFScanner.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>packages\BouncyCastle.Cryptography.2.6.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Logging, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>packages\Common.Logging.3.4.1\lib\net40\Common.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Logging.Core, Version=3.4.1.0, Culture=neutral, PublicKeyToken=af08829b84f0328e, processorArchitecture=MSIL">
+      <HintPath>packages\Common.Logging.Core.3.4.1\lib\net40\Common.Logging.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="CustomMessageBox">
+      <HintPath>.\CustomMessageBox.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Charts, Version=14.1.0.21, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar.Charts.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Layout, Version=14.1.0.21, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar.Layout.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.Schedule, Version=14.1.0.21, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar.Schedule.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar.SuperGrid, Version=14.1.0.21, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar.SuperGrid.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2, Version=14.1.0.21, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.SuperGrid.Design, Version=14.1.0.21, Culture=neutral, PublicKeyToken=26d81176cfa2b486, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.SuperGrid.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.TreeGX, Version=14.1.0.21, Culture=neutral, PublicKeyToken=055db68f670cfeab, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.TreeGX.dll</HintPath>
+    </Reference>
+    <Reference Include="DNTScanner.Core, Version=1.1.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\DNTScanner.Core.1.1.2\lib\net40\DNTScanner.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.5.5631.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\DocumentFormat.OpenXml.2.5\lib\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.4.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>packages\DocumentFormat.OpenXml.Framework.3.4.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.33.5.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Protobuf.3.33.5\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=1.4.2.13, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>packages\SharpZipLib.1.4.2\lib\netstandard2.0\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.ByteCode, Version=9.3.11.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <HintPath>packages\IKVM.ByteCode.9.3.11\lib\net472\IKVM.ByteCode.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.CoreLib, Version=8.15.0.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <HintPath>packages\IKVM.8.15.0\lib\net472\IKVM.CoreLib.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.Java, Version=8.15.0.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <HintPath>packages\IKVM.8.15.0\lib\net472\IKVM.Java.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.Runtime, Version=8.15.0.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <HintPath>packages\IKVM.8.15.0\lib\net472\IKVM.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="InputBoxAdv, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\++++ Code Share\dll\InputBoxAdv.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.barcodes, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.barcodes.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.bouncy-castle-adapter, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.bouncy-castle-adapter.9.5.0\lib\net461\itext.bouncy-castle-adapter.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.bouncy-castle-connector, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.bouncy-castle-connector.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.commons, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.commons.9.5.0\lib\net461\itext.commons.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.forms, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.forms.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.io, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.io.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.kernel, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.kernel.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.layout, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.layout.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.pdfa, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.pdfa.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.pdfua, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.pdfua.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.sign, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.sign.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.styledxmlparser, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.styledxmlparser.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.svg, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\itext.9.5.0\lib\net461\itext.svg.dll</HintPath>
+    </Reference>
+    <Reference Include="JetBrains.Annotations, Version=4242.42.42.42, Culture=neutral, PublicKeyToken=1010a0d8d6380325, processorArchitecture=MSIL">
+      <HintPath>packages\JetBrains.Annotations.2025.2.0\lib\net20\JetBrains.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="LiveSwitch.TextControl">
+      <HintPath>.\LiveSwitch.TextControl.exe</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=3.3.0.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>packages\log4net.3.3.0\lib\net462\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Mail, Version=3.0.25338.1532, Culture=neutral, PublicKeyToken=6dc438ab78a525b3, processorArchitecture=MSIL">
+      <HintPath>packages\Mail.dll.3.0.25338.1532\lib\net48\Mail.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.7, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.9.0.7\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.Cryptography, Version=9.0.0.7, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.Cryptography.9.0.7\lib\net462\Microsoft.Bcl.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=9.0.0.7, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.DependencyInjection.9.0.7\lib\net462\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=9.0.0.7, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.DependencyInjection.Abstractions.9.0.7\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=9.0.0.7, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Logging.9.0.7\lib\net462\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=9.0.0.7, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Logging.Abstractions.9.0.7\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=9.0.0.7, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Options.9.0.7\lib\net462\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=9.0.0.7, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Primitives.9.0.7\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Posix, Version=7.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Mono.Posix.7.1.0-final.1.21458.1\lib\net45\Mono.Posix.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Unix, Version=7.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Mono.Unix.7.1.0-final.1.21458.1\lib\net45\Mono.Unix.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=9.6.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>packages\MySql.Data.9.6.0\lib\net462\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NotificationWindow, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\NotificationWindow.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="nUpdate, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\nUpdate.4.0.0\lib\netstandard2.0\nUpdate.dll</HintPath>
+    </Reference>
+    <Reference Include="nUpdate.UI.WindowsForms, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\nUpdate.UI.WindowsForms.1.0.0\lib\net461\nUpdate.UI.WindowsForms.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfiumViewer, Version=2.13.0.0, Culture=neutral, PublicKeyToken=91e4789cfb0609e0, processorArchitecture=MSIL">
+      <HintPath>packages\PdfiumViewer.2.13.0.0\lib\net20\PdfiumViewer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PdfSharp, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.BarCodes, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.BarCodes.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.Charting, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.Charting.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.Cryptography, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.Quality, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.Quality.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.Shared, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.Snippets, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.Snippets.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.System, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.System.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp.WPFonts, Version=6.2.4.0, Culture=neutral, PublicKeyToken=f94615aa0424f9eb, processorArchitecture=MSIL">
+      <HintPath>packages\PDFsharp.6.2.4\lib\netstandard2.0\PdfSharp.WPFonts.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="Renci.SshNet, Version=2025.1.0.1, Culture=neutral, PublicKeyToken=1cee9f8bde3db106, processorArchitecture=MSIL">
+      <HintPath>packages\SSH.NET.2025.1.0\lib\net462\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="ShowMessage, Version=1.2018.65.904, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\++++ Code Share\dll\ShowMessage.dll</HintPath>
+    </Reference>
+    <Reference Include="SimMetrics.Net, Version=1.0.5.0, Culture=neutral, PublicKeyToken=c58dc06d59f3391b, processorArchitecture=MSIL">
+      <HintPath>packages\SimMetrics.Net.1.0.5\lib\net45\SimMetrics.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="SpreadsheetLight, Version=3.4.11.0, Culture=neutral, PublicKeyToken=32fbb46dc1730c57, processorArchitecture=MSIL">
+      <HintPath>packages\SpreadsheetLight.3.4.11\lib\net40\SpreadsheetLight.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=10.0.0.2, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Collections.Immutable.10.0.2\lib\net462\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=10.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Configuration.ConfigurationManager.10.0.3\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=10.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Diagnostics.DiagnosticSource.10.0.3\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Drawing.Common.10.0.2\lib\net462\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Formats.Asn1, Version=10.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Formats.Asn1.10.0.3\lib\net462\System.Formats.Asn1.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Compression.4.3.0\lib\net46\System.IO.Compression.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.IO.Compression.ZipFile, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Compression.ZipFile.4.3.0\lib\net46\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.FileSystem.Primitives.4.3.0\lib\net46\System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Packaging, Version=10.0.0.2, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Packaging.10.0.2\lib\net462\System.IO.Packaging.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=10.0.0.3, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Pipelines.10.0.3\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Metadata, Version=10.0.0.2, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Reflection.Metadata.10.0.2\lib\net462\System.Reflection.Metadata.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.InteropServices.RuntimeInformation.4.3.0\lib\net45\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=6.0.0.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.AccessControl.6.0.1\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Pkcs, Version=9.0.0.7, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Cryptography.Pkcs.9.0.7\lib\net462\System.Security.Cryptography.Pkcs.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Text.Encodings.Web, Version=10.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encodings.Web.10.0.2\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.7, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Json.9.0.7\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml.Linq, Version=3.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\System.Xml.Linq.3.5.21022.801\lib\net20\System.Xml.Linq.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="TimePicker">
+      <HintPath>.\TimePicker.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFirewallHelper, Version=2.2.0.85, Culture=neutral, PublicKeyToken=310fd07b25df79b3, processorArchitecture=MSIL">
+      <HintPath>packages\WindowsFirewallHelper.2.2.0.86\lib\net40\WindowsFirewallHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="ZstdSharp, Version=0.8.7.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>packages\ZstdSharp.Port.0.8.7\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\++++ Code Share\classes\clsDBconnect.vb">
+      <Link>clsDBconnect.vb</Link>
+    </Compile>
+    <Compile Include="..\++++ Code Share\classes\clsHelperDB.vb">
+      <Link>clsHelperDB.vb</Link>
+    </Compile>
+    <Compile Include="clsCheckUserFileAccessRights.vb" />
+    <Compile Include="clsCheckLicense.vb" />
+    <Compile Include="clsDbConnectLocal.vb" />
+    <Compile Include="clsIniFile.vb" />
+    <Compile Include="clsInvokeLocal.vb" />
+    <Compile Include="clsHelperLocal.vb" />
+    <Compile Include="clsLoadLists.vb" />
+    <Compile Include="clsMain.vb" />
+    <Compile Include="clsRunningThreadsList.vb" />
+    <Compile Include="clsTest.vb" />
+    <Compile Include="DataGridViewDisableButtonCell.vb" />
+    <Compile Include="DataGridViewDisableButtonColumn.vb" />
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMainError.Designer.vb">
+      <DependentUpon>frmMainError.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMainError.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDocumentScanning.Designer.vb">
+      <DependentUpon>frmDocumentScanning.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDocumentScanning.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Export_XLSX.designer.vb">
+      <DependentUpon>frmMDI_Export_XLSX.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Export_XLSX.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_OrderDocuments.Designer.vb">
+      <DependentUpon>frmMDI_OrderDocuments.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_OrderDocuments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowHistory.Designer.vb">
+      <DependentUpon>frmShowHistory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowHistory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAbout.designer.vb">
+      <DependentUpon>frmAbout.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAbout.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Settings.Designer.vb">
+      <DependentUpon>frmMDI_Settings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Settings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.designer.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_OrderPDF.Designer.vb">
+      <DependentUpon>frmMDI_OrderPDF.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_OrderPDF.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Release.Designer.vb">
+      <DependentUpon>frmMDI_Release.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Release.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Approval.Designer.vb">
+      <DependentUpon>frmMDI_Approval.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Approval.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Dismounting.Designer.vb">
+      <DependentUpon>frmMDI_Dismounting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Dismounting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Reporting.Designer.vb">
+      <DependentUpon>frmMDI_Reporting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Reporting.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_User.Designer.vb">
+      <DependentUpon>frmMDI_User.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_User.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Customer.Designer.vb">
+      <DependentUpon>frmMDI_Customer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Customer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Employees.Designer.vb">
+      <DependentUpon>frmMDI_Employees.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Employees.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_CompanyData.Designer.vb">
+      <DependentUpon>frmMDI_CompanyData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_CompanyData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Licensing.Designer.vb">
+      <DependentUpon>frmMDI_Licensing.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Licensing.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Export_PDF.Designer.vb">
+      <DependentUpon>frmMDI_Export_PDF.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Export_PDF.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Order.Designer.vb">
+      <DependentUpon>frmMDI_Order.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Order.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Export_DLD.Designer.vb">
+      <DependentUpon>frmMDI_Export_DLD.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Export_DLD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMDI_Start.Designer.vb">
+      <DependentUpon>frmMDI_Start.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMDI_Start.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditDirectedHours.designer.vb">
+      <DependentUpon>frmEditDirectedHours.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditDirectedHours.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmNewMaterial.Designer.vb">
+      <DependentUpon>frmNewMaterial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmNewMaterial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPasswordInput.Designer.vb">
+      <DependentUpon>frmPasswordInput.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPasswordInput.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDoubleInput.Designer.vb">
+      <DependentUpon>frmDoubleInput.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmDoubleInput.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSalesConfirmation.Designer.vb">
+      <DependentUpon>frmSalesConfirmation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSalesConfirmation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTest.Designer.vb">
+      <DependentUpon>frmTest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmTest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWait.Designer.vb">
+      <DependentUpon>frmWait.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmWait.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPdfViewer.Designer.vb">
+      <DependentUpon>frmPdfViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPdfViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChangePassword.Designer.vb">
+      <DependentUpon>frmChangePassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmChangePassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.vb">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminMaterial.Designer.vb">
+      <DependentUpon>frmAdminMaterial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminMaterial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditMaterial.designer.vb">
+      <DependentUpon>frmEditMaterial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditMaterial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditOrder.Designer.vb">
+      <DependentUpon>frmEditOrder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditOrder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSplash.designer.vb">
+      <DependentUpon>frmSplash.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmSplash.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="modMain.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RadioListBox.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="clsStructures.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmMainError.resx">
+      <DependentUpon>frmMainError.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAbout.resx">
+      <DependentUpon>frmAbout.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Approval.resx">
+      <DependentUpon>frmMDI_Approval.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Customer.resx">
+      <DependentUpon>frmMDI_Customer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_CompanyData.resx">
+      <DependentUpon>frmMDI_CompanyData.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Dismounting.resx">
+      <DependentUpon>frmMDI_Dismounting.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Employees.resx">
+      <DependentUpon>frmMDI_Employees.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Export_XLSX.resx">
+      <DependentUpon>frmMDI_Export_XLSX.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Export_DLD.resx">
+      <DependentUpon>frmMDI_Export_DLD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Export_PDF.resx">
+      <DependentUpon>frmMDI_Export_PDF.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Licensing.resx">
+      <DependentUpon>frmMDI_Licensing.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Order.resx">
+      <DependentUpon>frmMDI_Order.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_OrderDocuments.resx">
+      <DependentUpon>frmMDI_OrderDocuments.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_OrderPDF.resx">
+      <DependentUpon>frmMDI_OrderPDF.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Release.resx">
+      <DependentUpon>frmMDI_Release.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Reporting.resx">
+      <DependentUpon>frmMDI_Reporting.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Settings.resx">
+      <DependentUpon>frmMDI_Settings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_Start.resx">
+      <DependentUpon>frmMDI_Start.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDoubleInput.resx">
+      <DependentUpon>frmDoubleInput.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditDirectedHours.resx">
+      <DependentUpon>frmEditDirectedHours.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMDI_User.resx">
+      <DependentUpon>frmMDI_User.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmNewMaterial.resx">
+      <DependentUpon>frmNewMaterial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPasswordInput.resx">
+      <DependentUpon>frmPasswordInput.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShowHistory.resx">
+      <DependentUpon>frmShowHistory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTest.resx">
+      <DependentUpon>frmTest.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSalesConfirmation.resx">
+      <DependentUpon>frmSalesConfirmation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmWait.resx">
+      <DependentUpon>frmWait.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChangePassword.resx">
+      <DependentUpon>frmChangePassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminMaterial.resx">
+      <DependentUpon>frmAdminMaterial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditMaterial.resx">
+      <DependentUpon>frmEditMaterial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditOrder.resx">
+      <DependentUpon>frmEditOrder.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPdfViewer.resx">
+      <DependentUpon>frmPdfViewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSplash.resx">
+      <DependentUpon>frmSplash.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".editorconfig" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>PublicSettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 und x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\door_out_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\save_blue_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\settings_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\system_software_update_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\new.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\close16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\color_picker.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\database_check_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\minus_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\plus_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\trash_full_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\cancel_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\check_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\open_folder_yellow.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\MSO2010_SortDialogClassic.ico" />
+    <None Include="Images\MSO2010_SortDown.ico" />
+    <None Include="Images\history_16.ico" />
+    <None Include="Images\info.ico" />
+    <None Include="Images\scanner_16.ico" />
+    <None Include="Images\document_add_16.ico" />
+    <None Include="Images\eye_16.ico" />
+    <None Include="Images\eye_16_closed.ico" />
+    <Content Include="ChangeLog.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="ProStruktura.ini" />
+    <None Include="Temp\prostruktura_briks_rot.png" />
+    <None Include="Temp\prostruktura_rot.png" />
+    <None Include="Resources\key_16.ico" />
+    <None Include="ProStruktura.ruleset" />
+    <None Include="Resources\ico_new.ico" />
+    <None Include="Resources\add_item_blue_16.ico" />
+    <None Include="Images\search2_16.ico" />
+    <None Include="Images\edit_16.ico" />
+    <None Include="Images\felbermayr_150.jpg" />
+    <None Include="Images\eraser_16.ico" />
+    <None Include="Images\refresh_blue_16.ico" />
+    <None Include="Images\arrow_down_16.ico" />
+    <None Include="Images\arrow_up_16.ico" />
+    <None Include="Images\update_16.ico" />
+    <None Include="Images\copy_16.ico" />
+    <Content Include="Data_2_32.ico" />
+    <None Include="Images\tools_16.ico" />
+    <None Include="Images\Login_16.ico" />
+    <None Include="Images\Logout_16.ico" />
+    <None Include="Images\exit_16.ico" />
+    <None Include="Images\users_16.ico" />
+    <None Include="Images\employee_16.ico" />
+    <None Include="Images\customer_16.ico" />
+    <None Include="Images\ProStruktura_16.ico" />
+    <None Include="Images\order_16.ico" />
+    <None Include="Images\checkbox_13.ico" />
+    <None Include="Images\checkbox_leer_13.ico" />
+    <None Include="Images\no_avatar.gif" />
+    <None Include="Images\login_48.ico" />
+    <None Include="Images\exit_48.ico" />
+    <None Include="Images\exit_36.ico" />
+    <None Include="Images\login_36.ico" />
+    <None Include="Images\home_32.ico" />
+    <None Include="Images\key_16.ico" />
+    <None Include="Images\material_16.ico" />
+    <None Include="Images\help_16.ico" />
+    <None Include="Images\email_blank_16.ico" />
+    <None Include="Images\work\user_other_48.ico" />
+    <None Include="Images\Person_Undefined.png" />
+    <None Include="Images\ChartType_16.ico" />
+    <None Include="Images\database_16.ico" />
+    <None Include="Images\home_16.ico" />
+    <None Include="Images\MailMergeStartEnvelopes_16.ico" />
+    <None Include="Images\ms_excel_16.ico" />
+    <None Include="Images\user_group_16.ico" />
+    <None Include="Images\Person_Undefined_150.ico" />
+    <None Include="Images\exit_32.ico" />
+    <None Include="Images\export_16.ico" />
+    <None Include="Images\Auftrag_16.ico" />
+    <None Include="Images\label_blue_new_16.ico" />
+    <None Include="Images\open_folder_yellow_16.ico" />
+    <None Include="Images\timeshare_Logo_klein.png" />
+    <None Include="Images\felbermayr_85.jpg" />
+    <None Include="Images\exit_gn_16.ico" />
+    <None Include="Images\attachment_16.ico" />
+    <None Include="Images\eyes.ico" />
+    <None Include="Images\attachment_plus_16.ico" />
+    <None Include="Images\pdf_16.ico" />
+    <None Include="Images\Traffic_green.ico" />
+    <None Include="Images\Traffic_red.ico" />
+    <None Include="Images\Traffic_yellow.ico" />
+    <None Include="Images\felbermayr_100.jpg" />
+    <None Include="Images\felbermayr_120.jpg" />
+    <None Include="Images\timeshare_Logo_85.jpg" />
+    <None Include="Images\timeshare_Logo_120.jpg" />
+    <None Include="Images\reset_16.ico" />
+    <None Include="Images\printer_16.ico" />
+    <None Include="Images\fast_backward_16.ico" />
+    <None Include="Images\fast_forward_16.ico" />
+    <None Include="Images\go_backward_16.ico" />
+    <None Include="Images\go_forward_16.ico" />
+    <None Include="Images\FitBest_16.ico" />
+    <None Include="Images\FitHeight_16.ico" />
+    <None Include="Images\FitWidth_16.ico" />
+    <None Include="Images\add_16.ico" />
+    <None Include="Images\add_left_19.ico" />
+    <None Include="Images\reports_16.ico" />
+    <None Include="Images\EmptyLogo.jpg" />
+    <None Include="Images\key_enter_16.ico" />
+    <None Include="Images\process_16.ico" />
+    <None Include="Images\maintenance_16.ico" />
+    <None Include="Images\arrow_down_red_16.ico" />
+    <None Include="Images\arrow_up_green_16.ico" />
+    <None Include="Images\calendar_today.ico" />
+    <Content Include="ErrorCodes.txt" />
+    <None Include="Images\database_copy_16.ico" />
+    <None Include="Images\work\Tooltip_Telefonnummer.png" />
+    <None Include="Images\work\Tooltip_Emailadresse.png" />
+    <Content Include="MailLicense.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="WIA">
+      <Guid>{94A0E92D-43C0-494E-AC29-FD45948A5221}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\+++ eigene DLLs\.NET\TimeShare Error .NET\TimeShare Error .NET.vbproj">
+      <Project>{E192F346-026E-4ACB-BD3D-670934F97602}</Project>
+      <Name>TimeShare Error .NET</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\+++ eigene DLLs\.NET\TimeShare Helper .NET\TimeShare Helper .NET.vbproj">
+      <Project>{D9149106-BCB9-4C54-891C-3181FDB37E03}</Project>
+      <Name>TimeShare Helper .NET</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Dieses Projekt verweist auf mindestens ein NuGet-Paket, das auf diesem Computer fehlt. Verwenden Sie die Wiederherstellung von NuGet-Paketen, um die fehlenden Dateien herunterzuladen. Weitere Informationen finden Sie unter "http://go.microsoft.com/fwlink/?LinkID=322105". Die fehlende Datei ist "{0}".</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86_64.v8-xfa.props'))" />
+    <Error Condition="!Exists('packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets'))" />
+    <Error Condition="!Exists('packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\build\PdfiumViewer.Native.x86.v8-xfa.props'))" />
+    <Error Condition="!Exists('packages\Mono.Unix.7.1.0-final.1.21458.1\build\Mono.Unix.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Mono.Unix.7.1.0-final.1.21458.1\build\Mono.Unix.targets'))" />
+    <Error Condition="!Exists('packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets'))" />
+  </Target>
+  <Import Project="packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets" Condition="Exists('packages\Microsoft.Bcl.Build.1.0.21\build\Microsoft.Bcl.Build.targets')" />
+  <PropertyGroup>
+    <PostBuildEvent>if $(ConfigurationName) == Release F:\ProStruktura\AfterReleaseBuild\ftp.cmd</PostBuildEvent>
+  </PropertyGroup>
+  <Import Project="packages\Mono.Unix.7.1.0-final.1.21458.1\build\Mono.Unix.targets" Condition="Exists('packages\Mono.Unix.7.1.0-final.1.21458.1\build\Mono.Unix.targets')" />
+  <Import Project="packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets" Condition="Exists('packages\System.ValueTuple.4.6.1\build\net471\System.ValueTuple.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

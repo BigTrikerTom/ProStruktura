@@ -1,0 +1,344 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1539587652843" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587652947" level="INFO" thread="GUI-Thread"><log4j:message>Programm wird gestartet.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587657664" level="INFO" thread="GUI-Thread"><log4j:message>Einstellungen lesen...</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587657751" level="INFO" thread="GUI-Thread"><log4j:message>DB-Tabelle mit Einstellungen: prost_settings</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587657755" level="INFO" thread="GUI-Thread"><log4j:message>Datenbankverbindung wird hergestellt.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587658853" level="INFO" thread="GUI-Thread"><log4j:message>Temp-Verzeichnis aufräumen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587658865" level="INFO" thread="GUI-Thread"><log4j:message>Firmendaten laden.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587659374" level="INFO" thread="GUI-Thread"><log4j:message>Lizensierung prüfen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587661179" level="INFO" thread="GUI-Thread"><log4j:message>Auf Aktualisierung prüfen...</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539587661221" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Zugriff auf den Pfad "C:\Program Files (x86)\ConDrop_Updater\" wurde verweigert.
+Message: 	Der Zugriff auf den Pfad "C:\Program Files (x86)\ConDrop_Updater\" wurde verweigert.
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Zugriff auf den Pfad "C:\Program Files (x86)\ConDrop_Updater\" wurde verweigert.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void InternalCreateDirectory(System.String, System.String, System.Object, Boolean) line 0 column 0 
+at  System.IO.DirectoryInfo InternalCreateDirectoryHelper(System.String, Boolean) line 0 column 0 
+at  System.String ValPath(System.String, Boolean) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   bei System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   bei System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   bei ProStruktura.clsHelper.ValPath(String Path, Boolean CreatePath)
+   bei ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539587662493" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587665191" level="INFO" thread="GUI-Thread"><log4j:message>Listen laden.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587665485" level="INFO" thread="GUI-Thread"><log4j:message>Programmoberfläche einrichten.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587665810" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587665817" level="INFO" thread="GUI-Thread"><log4j:message>Benutzeranmeldung starten.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539587666181" level="INFO" thread="GUI-Thread"><log4j:message>Programm wurde vollständig gestartet.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539601044228" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+Message: 	Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_CreateNewOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+============================================
+
+Message: 
+at  Void Btn_CreateNewOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void WmReflectCommand(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei ProStruktura.frmMain.Btn_CreateNewOrder_Click(Object sender, EventArgs e)
+   bei System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   bei DevComponents.DotNetBar.Controls.ComboBoxEx.OnSelectedIndexChanged(EventArgs e)
+   bei System.Windows.Forms.ComboBox.WmReflectCommand(Message&amp; m)
+   bei System.Windows.Forms.ComboBox.WndProc(Message&amp; m)
+   bei DevComponents.DotNetBar.Controls.ComboBoxEx.WndProc(Message&amp; m)
+   bei System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539601045261" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539601045345" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+Message: 	Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_CreateNewOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+============================================
+
+Message: 
+at  Void Btn_CreateNewOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void WmReflectCommand(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei ProStruktura.frmMain.Btn_CreateNewOrder_Click(Object sender, EventArgs e)
+   bei System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   bei DevComponents.DotNetBar.Controls.ComboBoxEx.OnSelectedIndexChanged(EventArgs e)
+   bei System.Windows.Forms.ComboBox.WmReflectCommand(Message&amp; m)
+   bei System.Windows.Forms.ComboBox.WndProc(Message&amp; m)
+   bei DevComponents.DotNetBar.Controls.ComboBoxEx.WndProc(Message&amp; m)
+   bei System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539601046371" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612752249" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612752295" level="INFO" thread="GUI-Thread"><log4j:message>Programm wird gestartet.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612756703" level="INFO" thread="GUI-Thread"><log4j:message>Einstellungen lesen...</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612756781" level="INFO" thread="GUI-Thread"><log4j:message>DB-Tabelle mit Einstellungen: prost_settings</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612756796" level="INFO" thread="GUI-Thread"><log4j:message>Datenbankverbindung wird hergestellt.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612757849" level="INFO" thread="GUI-Thread"><log4j:message>Temp-Verzeichnis aufräumen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612757864" level="INFO" thread="GUI-Thread"><log4j:message>Firmendaten laden.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612758269" level="INFO" thread="GUI-Thread"><log4j:message>Lizensierung prüfen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612760139" level="INFO" thread="GUI-Thread"><log4j:message>Auf Aktualisierung prüfen...</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539612760185" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Zugriff auf den Pfad "C:\Program Files (x86)\ConDrop_Updater\" wurde verweigert.
+Message: 	Der Zugriff auf den Pfad "C:\Program Files (x86)\ConDrop_Updater\" wurde verweigert.
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Zugriff auf den Pfad "C:\Program Files (x86)\ConDrop_Updater\" wurde verweigert.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void InternalCreateDirectory(System.String, System.String, System.Object, Boolean) line 0 column 0 
+at  System.IO.DirectoryInfo InternalCreateDirectoryHelper(System.String, Boolean) line 0 column 0 
+at  System.String ValPath(System.String, Boolean) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   bei System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   bei System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   bei ProStruktura.clsHelper.ValPath(String Path, Boolean CreatePath)
+   bei ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539612761431" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612764201" level="INFO" thread="GUI-Thread"><log4j:message>Listen laden.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612764537" level="INFO" thread="GUI-Thread"><log4j:message>Programmoberfläche einrichten.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612764786" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612764801" level="INFO" thread="GUI-Thread"><log4j:message>Benutzeranmeldung starten.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1539612765378" level="INFO" thread="GUI-Thread"><log4j:message>Programm wurde vollständig gestartet.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539612933020" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+Message: 	You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+Routine übergeben: 	SaveDirectedHours
+Routine ermittelt Name: 	ReadPacket
+Routine ermittelt Modul: 	MySql.Data.dll
+Quelle: 	MySql.Data
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+============================================
+
+Message: 
+at  MySql.Data.MySqlClient.MySqlPacket ReadPacket() line 0 column 0 
+at  Int32 GetResult(Int32 ByRef, Int64 ByRef) line 0 column 0 
+at  MySql.Data.MySqlClient.ResultSet NextResult(Int32, Boolean) line 0 column 0 
+at  Boolean NextResult() line 0 column 0 
+at  MySql.Data.MySqlClient.MySqlDataReader ExecuteReader(System.Data.CommandBehavior) line 0 column 0 
+at  Int32 ExecuteNonQuery() line 0 column 0 
+at  Void SaveDirectedHours(Int32, System.String) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei MySql.Data.MySqlClient.MySqlStream.ReadPacket()
+   bei MySql.Data.MySqlClient.NativeDriver.GetResult(Int32&amp; affectedRow, Int64&amp; insertedId)
+   bei MySql.Data.MySqlClient.Driver.NextResult(Int32 statementId, Boolean force)
+   bei MySql.Data.MySqlClient.MySqlDataReader.NextResult()
+   bei MySql.Data.MySqlClient.MySqlCommand.ExecuteReader(CommandBehavior behavior)
+   bei MySql.Data.MySqlClient.MySqlCommand.ExecuteNonQuery()
+   bei ProStruktura.frmEditOrder.SaveDirectedHours(Int32 order_id, String action)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539612934063" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539612934141" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+Message: 	You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+Routine übergeben: 	SaveMaterial
+Routine ermittelt Name: 	ReadPacket
+Routine ermittelt Modul: 	MySql.Data.dll
+Quelle: 	MySql.Data
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1
+============================================
+
+Message: 
+at  MySql.Data.MySqlClient.MySqlPacket ReadPacket() line 0 column 0 
+at  Int32 GetResult(Int32 ByRef, Int64 ByRef) line 0 column 0 
+at  MySql.Data.MySqlClient.ResultSet NextResult(Int32, Boolean) line 0 column 0 
+at  Boolean NextResult() line 0 column 0 
+at  MySql.Data.MySqlClient.MySqlDataReader ExecuteReader(System.Data.CommandBehavior) line 0 column 0 
+at  Int32 ExecuteNonQuery() line 0 column 0 
+at  Void SaveMaterial(Int32, System.String) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei MySql.Data.MySqlClient.MySqlStream.ReadPacket()
+   bei MySql.Data.MySqlClient.NativeDriver.GetResult(Int32&amp; affectedRow, Int64&amp; insertedId)
+   bei MySql.Data.MySqlClient.Driver.NextResult(Int32 statementId, Boolean force)
+   bei MySql.Data.MySqlClient.MySqlDataReader.NextResult()
+   bei MySql.Data.MySqlClient.MySqlCommand.ExecuteReader(CommandBehavior behavior)
+   bei MySql.Data.MySqlClient.MySqlCommand.ExecuteNonQuery()
+   bei ProStruktura.frmEditOrder.SaveMaterial(Int32 order_id, String action)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539612935200" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539613270550" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+Message: 	Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+Routine übergeben: 	MaterialChanged
+Routine ermittelt Name: 	MaterialChanged
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+============================================
+
+Message: 
+at  Void MaterialChanged(Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei ProStruktura.frmEditOrder.MaterialChanged(Boolean ResetChange)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539613271702" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539613274182" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+Message: 	Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+Routine übergeben: 	MaterialChanged
+Routine ermittelt Name: 	MaterialChanged
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+============================================
+
+Message: 
+at  Void MaterialChanged(Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei ProStruktura.frmEditOrder.MaterialChanged(Boolean ResetChange)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539613275331" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1539613277391" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+Message: 	Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+Routine übergeben: 	MaterialChanged
+Routine ermittelt Name: 	MaterialChanged
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Das Objekt des Typs "DevComponents.DotNetBar.SuperGrid.GridGroup" kann nicht in Typ "DevComponents.DotNetBar.SuperGrid.GridRow" umgewandelt werden.
+============================================
+
+Message: 
+at  Void MaterialChanged(Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   bei ProStruktura.frmEditOrder.MaterialChanged(Boolean ResetChange)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1539613278413" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA03" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA03" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>

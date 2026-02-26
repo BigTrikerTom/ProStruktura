@@ -1,0 +1,180 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1510671074697" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1510671078285" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1510671870795" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1510671874008" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1510671977173" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	ButtonX1_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmEditOrder
+frmEditMaterial
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void ButtonX1_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmEditMaterial.ButtonX1_Click(Object sender, EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1510671978327" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	ButtonX1_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmEditOrder
+frmEditMaterial
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void ButtonX1_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmEditMaterial.ButtonX1_Click(Object sender, EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:throwable>System.NullReferenceException: Object reference not set to an instance of an object.
+   at ProStruktura.frmEditMaterial.ButtonX1_Click(Object sender, EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)</log4j:throwable><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1510671980636" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	ButtonX1_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmEditOrder
+frmEditMaterial
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void ButtonX1_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmEditMaterial.ButtonX1_Click(Object sender, EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1510671981244" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	ButtonX1_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmEditOrder
+frmEditMaterial
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void ButtonX1_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmEditMaterial.ButtonX1_Click(Object sender, EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:throwable>System.NullReferenceException: Object reference not set to an instance of an object.
+   at ProStruktura.frmEditMaterial.ButtonX1_Click(Object sender, EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)</log4j:throwable><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>

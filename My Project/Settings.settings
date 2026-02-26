@@ -1,0 +1,48 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="My" GeneratedClassName="MySettings" UseMySettingsClassName="true">
+  <Profiles />
+  <Settings>
+    <Setting Name="allow_00" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">HBM5TJUlLoEtaM+4ZE6i4ZfLIDwQYXQkUV5usHOTRqs=</Value>
+    </Setting>
+    <Setting Name="allow_01" Type="System.String" Scope="User">
+      <Value Profile="(Default)">K8MKegYuv3ePzQ+YRU7G8g==</Value>
+    </Setting>
+    <Setting Name="allow_02" Type="System.String" Scope="User">
+      <Value Profile="(Default)">jnEry2YXH/4HByjSSa59jg==</Value>
+    </Setting>
+    <Setting Name="allow_03" Type="System.String" Scope="User">
+      <Value Profile="(Default)">1ao7QOzmJJ815wtHN1+lDzg==</Value>
+    </Setting>
+    <Setting Name="allow_04" Type="System.String" Scope="User">
+      <Value Profile="(Default)">AclhrCzVaPW6wZgD4+/zAg==</Value>
+    </Setting>
+    <Setting Name="SysMailRecipientAddress" Type="System.String" Scope="User">
+      <Value Profile="(Default)">ts@thomas-steger.com</Value>
+    </Setting>
+    <Setting Name="SysMailRecipientName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Thomas Steger</Value>
+    </Setting>
+    <Setting Name="SysMailRecipientCC" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="SysMailRecipientBCC" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="RegHive" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">CurrentUser</Value>
+    </Setting>
+    <Setting Name="Input1HistoryList" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;ts@thomas-steger.com&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="Input2HistoryList" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;Steger&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

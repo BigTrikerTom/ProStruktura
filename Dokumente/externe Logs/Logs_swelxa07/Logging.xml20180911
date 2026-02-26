@@ -1,0 +1,450 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1536672532736" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672532811" level="INFO" thread="GUI-Thread"><log4j:message>Programm wird gestartet.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672535162" level="INFO" thread="GUI-Thread"><log4j:message>Einstellungen lesen...</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672535209" level="INFO" thread="GUI-Thread"><log4j:message>DB-Tabelle mit Einstellungen: prost_settings</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672535212" level="INFO" thread="GUI-Thread"><log4j:message>Datenbankverbindung wird hergestellt.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672536251" level="INFO" thread="GUI-Thread"><log4j:message>Temp-Verzeichnis aufräumen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672536261" level="INFO" thread="GUI-Thread"><log4j:message>Firmendaten laden.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672536734" level="INFO" thread="GUI-Thread"><log4j:message>Lizensierung prüfen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672538163" level="INFO" thread="GUI-Thread"><log4j:message>Auf Aktualisierung prüfen...</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672540811" level="INFO" thread="GUI-Thread"><log4j:message>Listen laden.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672541186" level="INFO" thread="GUI-Thread"><log4j:message>Programmoberfläche einrichten.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672541460" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672541468" level="INFO" thread="GUI-Thread"><log4j:message>Benutzeranmeldung starten.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1536672541968" level="INFO" thread="GUI-Thread"><log4j:message>Programm wurde vollständig gestartet.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674285535" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Schlüssel ist nicht vorhanden.
+
+Message: 	Der Schlüssel ist nicht vorhanden.
+
+Routine übergeben: 	SignMsg
+Routine ermittelt Name: 	ComputeSignature
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Schlüssel ist nicht vorhanden.
+
+============================================
+
+Message: 
+at  Void ComputeSignature(System.Security.Cryptography.Pkcs.CmsSigner, Boolean) line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.ComputeSignature(CmsSigner signer, Boolean silent)
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674286848" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674286871" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The CMS message is not signed.
+Message: 	The CMS message is not signed.
+Routine übergeben: 	SignWithThisCert
+Routine ermittelt Name: 	Encode
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The CMS message is not signed.
+============================================
+
+Message: 
+at  Byte[] Encode() line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+at  System.String SignWithThisCert(System.String, System.String, System.String, SetPdfSignatureDef) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.Encode()
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+   at ProStruktura.clsHelperLocal.SignWithThisCert(String UnsignedPDFfilename, String SignedPDFfilename, String CertFilename, SetPdfSignatureDef SetPdfSignature)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674287903" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674292697" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\9501C412BB4669A08C43A4CE56EECDCE_signed.pdf' because it is being used by another process.
+Message: 	The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\9501C412BB4669A08C43A4CE56EECDCE_signed.pdf' because it is being used by another process.
+Routine übergeben: 	CreatePdfExport
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\9501C412BB4669A08C43A4CE56EECDCE_signed.pdf' because it is being used by another process.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void Init(System.String, System.IO.FileMode, System.IO.FileAccess, Int32, Boolean, System.IO.FileShare, Int32, System.IO.FileOptions, SECURITY_ATTRIBUTES, System.String, Boolean, Boolean, Boolean) line 0 column 0 
+at  Void .ctor(System.String, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare) line 0 column 0 
+at  PdfiumViewer.PdfDocument Load(System.String, System.String) line 0 column 0 
+at  Void Cbb_SelectPdf2Show_SelectedIndexChanged(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void set_SelectedIndex(Int32) line 0 column 0 
+at  Void CreatePdfExport(Int32) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at PdfiumViewer.PdfDocument.Load(String path, String password)
+   at ProStruktura.frmMain.Cbb_SelectPdf2Show_SelectedIndexChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   at DevComponents.DotNetBar.Controls.ComboBoxEx.OnSelectedIndexChanged(EventArgs e)
+   at System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   at ProStruktura.frmMain.CreatePdfExport(Int32 order_id)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674293727" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674355698" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Schlüssel ist nicht vorhanden.
+
+Message: 	Der Schlüssel ist nicht vorhanden.
+
+Routine übergeben: 	SignMsg
+Routine ermittelt Name: 	ComputeSignature
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Schlüssel ist nicht vorhanden.
+
+============================================
+
+Message: 
+at  Void ComputeSignature(System.Security.Cryptography.Pkcs.CmsSigner, Boolean) line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.ComputeSignature(CmsSigner signer, Boolean silent)
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674356726" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674356747" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The CMS message is not signed.
+Message: 	The CMS message is not signed.
+Routine übergeben: 	SignWithThisCert
+Routine ermittelt Name: 	Encode
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The CMS message is not signed.
+============================================
+
+Message: 
+at  Byte[] Encode() line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+at  System.String SignWithThisCert(System.String, System.String, System.String, SetPdfSignatureDef) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.Encode()
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+   at ProStruktura.clsHelperLocal.SignWithThisCert(String UnsignedPDFfilename, String SignedPDFfilename, String CertFilename, SetPdfSignatureDef SetPdfSignature)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674357774" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674362675" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\371A38689451CD30EBF3284CD981C5CD_signed.pdf' because it is being used by another process.
+Message: 	The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\371A38689451CD30EBF3284CD981C5CD_signed.pdf' because it is being used by another process.
+Routine übergeben: 	CreatePdfExport
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\371A38689451CD30EBF3284CD981C5CD_signed.pdf' because it is being used by another process.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void Init(System.String, System.IO.FileMode, System.IO.FileAccess, Int32, Boolean, System.IO.FileShare, Int32, System.IO.FileOptions, SECURITY_ATTRIBUTES, System.String, Boolean, Boolean, Boolean) line 0 column 0 
+at  Void .ctor(System.String, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare) line 0 column 0 
+at  PdfiumViewer.PdfDocument Load(System.String, System.String) line 0 column 0 
+at  Void Cbb_SelectPdf2Show_SelectedIndexChanged(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void set_SelectedIndex(Int32) line 0 column 0 
+at  Void CreatePdfExport(Int32) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at PdfiumViewer.PdfDocument.Load(String path, String password)
+   at ProStruktura.frmMain.Cbb_SelectPdf2Show_SelectedIndexChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   at DevComponents.DotNetBar.Controls.ComboBoxEx.OnSelectedIndexChanged(EventArgs e)
+   at System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   at ProStruktura.frmMain.CreatePdfExport(Int32 order_id)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674363711" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674436425" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Schlüssel ist nicht vorhanden.
+
+Message: 	Der Schlüssel ist nicht vorhanden.
+
+Routine übergeben: 	SignMsg
+Routine ermittelt Name: 	ComputeSignature
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Schlüssel ist nicht vorhanden.
+
+============================================
+
+Message: 
+at  Void ComputeSignature(System.Security.Cryptography.Pkcs.CmsSigner, Boolean) line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.ComputeSignature(CmsSigner signer, Boolean silent)
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674437451" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674437472" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The CMS message is not signed.
+Message: 	The CMS message is not signed.
+Routine übergeben: 	SignWithThisCert
+Routine ermittelt Name: 	Encode
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The CMS message is not signed.
+============================================
+
+Message: 
+at  Byte[] Encode() line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+at  System.String SignWithThisCert(System.String, System.String, System.String, SetPdfSignatureDef) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.Encode()
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+   at ProStruktura.clsHelperLocal.SignWithThisCert(String UnsignedPDFfilename, String SignedPDFfilename, String CertFilename, SetPdfSignatureDef SetPdfSignature)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674438504" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674440251" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\5CAC484FA181458F1F56899550225C66_signed.pdf' because it is being used by another process.
+Message: 	The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\5CAC484FA181458F1F56899550225C66_signed.pdf' because it is being used by another process.
+Routine übergeben: 	CreatePdfExport
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\5CAC484FA181458F1F56899550225C66_signed.pdf' because it is being used by another process.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void Init(System.String, System.IO.FileMode, System.IO.FileAccess, Int32, Boolean, System.IO.FileShare, Int32, System.IO.FileOptions, SECURITY_ATTRIBUTES, System.String, Boolean, Boolean, Boolean) line 0 column 0 
+at  Void .ctor(System.String, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare) line 0 column 0 
+at  PdfiumViewer.PdfDocument Load(System.String, System.String) line 0 column 0 
+at  Void Cbb_SelectPdf2Show_SelectedIndexChanged(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void set_SelectedIndex(Int32) line 0 column 0 
+at  Void CreatePdfExport(Int32) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at PdfiumViewer.PdfDocument.Load(String path, String password)
+   at ProStruktura.frmMain.Cbb_SelectPdf2Show_SelectedIndexChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   at DevComponents.DotNetBar.Controls.ComboBoxEx.OnSelectedIndexChanged(EventArgs e)
+   at System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   at ProStruktura.frmMain.CreatePdfExport(Int32 order_id)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674441279" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674499675" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Der Schlüssel ist nicht vorhanden.
+
+Message: 	Der Schlüssel ist nicht vorhanden.
+
+Routine übergeben: 	SignMsg
+Routine ermittelt Name: 	ComputeSignature
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Der Schlüssel ist nicht vorhanden.
+
+============================================
+
+Message: 
+at  Void ComputeSignature(System.Security.Cryptography.Pkcs.CmsSigner, Boolean) line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.ComputeSignature(CmsSigner signer, Boolean silent)
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674500712" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674500734" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The CMS message is not signed.
+Message: 	The CMS message is not signed.
+Routine übergeben: 	SignWithThisCert
+Routine ermittelt Name: 	Encode
+Routine ermittelt Modul: 	System.Security.dll
+Quelle: 	System.Security
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The CMS message is not signed.
+============================================
+
+Message: 
+at  Byte[] Encode() line 0 column 0 
+at  Byte[] SignMsg(Byte[], System.Security.Cryptography.X509Certificates.X509Certificate2, Boolean) line 0 column 0 
+at  System.String SignWithThisCert(System.String, System.String, System.String, SetPdfSignatureDef) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Security.Cryptography.Pkcs.SignedCms.Encode()
+   at ProStruktura.clsHelperLocal.SignMsg(Byte[] msg, X509Certificate2 signerCert, Boolean detached)
+   at ProStruktura.clsHelperLocal.SignWithThisCert(String UnsignedPDFfilename, String SignedPDFfilename, String CertFilename, SetPdfSignatureDef SetPdfSignature)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674501766" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1536674510776" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\0607705D657B339DF3A14B5345E96434_signed.pdf' because it is being used by another process.
+Message: 	The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\0607705D657B339DF3A14B5345E96434_signed.pdf' because it is being used by another process.
+Routine übergeben: 	CreatePdfExport
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+The process cannot access the file 'C:\Users\pinzlmar.FELBMAYR\AppData\Local\Temp\9\ProStruktura\0607705D657B339DF3A14B5345E96434_signed.pdf' because it is being used by another process.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void Init(System.String, System.IO.FileMode, System.IO.FileAccess, Int32, Boolean, System.IO.FileShare, Int32, System.IO.FileOptions, SECURITY_ATTRIBUTES, System.String, Boolean, Boolean, Boolean) line 0 column 0 
+at  Void .ctor(System.String, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare) line 0 column 0 
+at  PdfiumViewer.PdfDocument Load(System.String, System.String) line 0 column 0 
+at  Void Cbb_SelectPdf2Show_SelectedIndexChanged(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void OnSelectedIndexChanged(System.EventArgs) line 0 column 0 
+at  Void set_SelectedIndex(Int32) line 0 column 0 
+at  Void CreatePdfExport(Int32) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at PdfiumViewer.PdfDocument.Load(String path, String password)
+   at ProStruktura.frmMain.Cbb_SelectPdf2Show_SelectedIndexChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   at DevComponents.DotNetBar.Controls.ComboBoxEx.OnSelectedIndexChanged(EventArgs e)
+   at System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   at ProStruktura.frmMain.CreatePdfExport(Int32 order_id)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsHelper" timestamp="1536674511802" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler beim Versenden der Email: Es konnte keine Verbindung hergestellt werden, da der Zielcomputer die Verbindung verweigerte 10.1.0.193:465</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsHelper" method="SendSystemEmailUniversal" file="" line="0" /></log4j:event>

@@ -1,0 +1,322 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1509844869384" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844869883" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844871318" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:throwable>System.ArgumentNullException: Value cannot be null.
+Parameter name: input
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()</log4j:throwable><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844871349" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	Check4Update
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Boolean Check4Update(InvokeFrom, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.Check4Update(InvokeFrom InvokeFrom, Boolean ReturnOnly)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844871864" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	Check4Update
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Boolean Check4Update(InvokeFrom, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.Check4Update(InvokeFrom InvokeFrom, Boolean ReturnOnly)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:throwable>System.ArgumentNullException: Value cannot be null.
+Parameter name: input
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.Check4Update(InvokeFrom InvokeFrom, Boolean ReturnOnly)</log4j:throwable><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509844872051" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509844974950" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844975262" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844976151" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:throwable>System.ArgumentNullException: Value cannot be null.
+Parameter name: input
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()</log4j:throwable><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844976182" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	Check4Update
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Boolean Check4Update(InvokeFrom, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.Check4Update(InvokeFrom InvokeFrom, Boolean ReturnOnly)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1509844976697" level="ERROR" thread="GUI-Thread"><log4j:message>Unerwarteter Anwendungsfehler: 
+Message: 	Value cannot be null.
+Parameter name: input
+Routine übergeben: 	Check4Update
+Routine ermittelt Name: 	Match
+Routine ermittelt Modul: 	System.dll
+Quelle: 	System
+Internetverbindung: 	aufgebaut
+
+Programmversion aktuell: 	
+Programmversion soll: 	
+
+
+Geöffnete Forms: 
+frmMain
+frmSplash
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Value cannot be null.
+Parameter name: input
+============================================
+
+Message: 
+at  System.Text.RegularExpressions.Match Match(System.String) line 0 column 0 
+at  Boolean connect(SelectDatabase) line 0 column 0 
+at  Boolean Check4Update(InvokeFrom, Boolean) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.Check4Update(InvokeFrom InvokeFrom, Boolean ReturnOnly)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:throwable>System.ArgumentNullException: Value cannot be null.
+Parameter name: input
+   at System.Text.RegularExpressions.Regex.Match(String input)
+   at ProStruktura.DBconnect.connect(SelectDatabase Connection)
+   at ProStruktura.modUpdater.Check4Update(InvokeFrom InvokeFrom, Boolean ReturnOnly)</log4j:throwable><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509844976853" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509846865875" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1509846866671" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/updater.EXE ==&gt; C:\Program Files (x86)\TimeShareIT_Updater\updater.exe</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1509846866874" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/log4net.dll ==&gt; C:\Program Files (x86)\TimeShareIT_Updater\log4net.dll</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1509846867061" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/MySql.Data.dll ==&gt; C:\Program Files (x86)\TimeShareIT_Updater\MySql.Data.dll</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1509846867232" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/ShowMsg.dll ==&gt; C:\Program Files (x86)\TimeShareIT_Updater\ShowMsg.dll</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509846870540" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509846902769" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509846904423" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509846920272" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509846921910" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509847116990" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509847119064" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509847257983" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStructura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1509847261322" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>

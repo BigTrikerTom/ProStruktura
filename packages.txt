@@ -1,0 +1,24 @@
+Microsoft.Extensions.DependencyInjection                1010
+Microsoft.Extensions.DependencyInjection.Abstractions   1010
+Microsoft.Extensions.Logging                            1010
+Microsoft.Extensions.Logging.Configuration              1000
+Microsoft.Extensions.Logging.Console                    1000
+System.Text.Json                                        1000
+System.Text.Encoding.CodePages                          0010
+System.Security.Permissions                             0010
+System.Security.Cryptography.Xml                        1010
+System.Security.Cryptography.Pkcs                       1010
+System.Diagnostics.DiagnosticSource                     1111
+System.Configuration.ConfigurationManager               1111
+Microsoft.Extensions.Primitives                         1010
+Microsoft.Extensions.Options.ConfigurationExtensions    1000
+Microsoft.Extensions.Options                            1010
+Microsoft.Extensions.Logging.Abstractions               1010
+Microsoft.Extensions.Logging                            1010
+Microsoft.Extensions.DependencyInjection.Abstractions   1010
+Microsoft.Extensions.DependencyInjection                1010
+
+
+
+
+

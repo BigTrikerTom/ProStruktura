@@ -1,0 +1,37 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1512095328066" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="D:\VisualStudio\ProStruktura\frmMain.vb" line="630" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1512095329828" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="D:\VisualStudio\ProStruktura\frmMain.vb" line="687" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1512095523349" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="D:\VisualStudio\ProStruktura\frmMain.vb" line="668" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1512095526609" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="D:\VisualStudio\ProStruktura\frmMain.vb" line="723" /></log4j:event>
+<log4j:event logger="ProStruktura.modError" timestamp="1512095527420" level="ERROR" thread="10"><log4j:message>Fehler: Collection was modified; enumeration operation may not execute.
+Message: 	Collection was modified; enumeration operation may not execute.
+Routine übergeben: 	LoadCustomerList
+Routine ermittelt Name: 	MoveNextRare
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Collection was modified; enumeration operation may not execute.
+============================================
+
+Message: 
+at  Boolean MoveNextRare() line 0 column 0 
+at  Boolean MoveNext() line 0 column 0 
+at D:\VisualStudio\ProStruktura\frmMain.vb Void LoadCustomerList(System.Collections.Generic.List`1[DevComponents.DotNetBar.Controls.ComboBoxEx]) line 866 column 21 
+
+============================================
+
+StackTrace: 
+   at System.Collections.Generic.List`1.Enumerator.MoveNextRare()
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at ProStruktura.frmMain.LoadCustomerList(List`1 cbl) in D:\VisualStudio\ProStruktura\frmMain.vb:line 866
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.modError" method="HandleErrorCatch" file="D:\VisualStudio\ProStruktura\modError.vb" line="85" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1512096124864" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="D:\VisualStudio\ProStruktura\frmMain.vb" line="668" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1512096128124" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="D:\VisualStudio\ProStruktura\frmMain.vb" line="723" /></log4j:event>

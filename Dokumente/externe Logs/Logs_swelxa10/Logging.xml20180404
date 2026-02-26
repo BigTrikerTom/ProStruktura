@@ -1,0 +1,41 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1522813754243" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="402" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522813756240" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft in der IDE.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="571" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1522813756317" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Illegal characters in path.
+Message: 	Illegal characters in path.
+Routine übergeben: 	frmMain_Load
+Routine ermittelt Name: 	EmulateFileIOPermissionChecks
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Illegal characters in path.
+============================================
+
+Message: 
+at  Void EmulateFileIOPermissionChecks(System.String) line 0 column 0 
+at  Void QuickDemand(System.Security.Permissions.FileIOPermissionAccess, System.String, Boolean, Boolean) line 0 column 0 
+at  Void InternalDelete(System.String, Boolean) line 0 column 0 
+at F:\ProStruktura\frmMain.vb Void frmMain_Load(System.Object, System.EventArgs) line 597 column 13 
+
+============================================
+
+StackTrace: 
+   at System.Security.Permissions.FileIOPermission.EmulateFileIOPermissionChecks(String fullPath)
+   at System.Security.Permissions.FileIOPermission.QuickDemand(FileIOPermissionAccess access, String fullPath, Boolean checkForDuplicates, Boolean needFullPath)
+   at System.IO.File.InternalDelete(String path, Boolean checkHost)
+   at ProStruktura.frmMain.frmMain_Load(Object sender, EventArgs e) in F:\ProStruktura\frmMain.vb:line 597
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522814352114" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="441" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522814354203" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft in der IDE.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="582" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522815408331" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="441" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522815412825" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="590" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522848105508" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="441" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1522848109831" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="590" /></log4j:event>

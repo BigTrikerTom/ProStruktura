@@ -1,0 +1,15 @@
+ProStructura für den internen Gebrauch:
+=======================================
+
+DB-Server: db01.timeshareit.de
+DB-Name: prostruktura_timeshare
+Tabellenprefix: prost
+DB-Benutzer: prost_timeshare
+DB-Passwort: 14VIHOLB0385AFo
+
+Lizenz-Keys:
+============
+Hauptprogramm: UEVVP-L9O8X-LXRJV-PHV3V-ZD7QE
+DLD Export: 32VXH-OOL2D-VC2GU-WAKLR-O2B45
+PDF Export: 5SSRO-YP95G-ZXSQU-4XZA6-UVLJS
+Auswertung: 352B4-S6B6N-ALR73-3CWZ8-633GJ

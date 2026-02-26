@@ -1,0 +1,389 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1533898965520" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533898966855" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+Message: 	Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void InternalCreateDirectory(System.String, System.String, System.Object, Boolean) line 0 column 0 
+at  System.IO.DirectoryInfo InternalCreateDirectoryHelper(System.String, Boolean) line 0 column 0 
+at  System.String ValPath(System.String, Boolean) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   at System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   at ProStruktura.clsHelper.ValPath(String Path, Boolean CreatePath)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1533898986548" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533899080532" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	LoadUserData
+Routine ermittelt Name: 	LoadUserData
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void LoadUserData() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.LoadUserData()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533899918562" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_OpenOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void Btn_OpenOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.Uctl_SearchOrder.Btn_OpenOrder_Click(Object sender, EventArgs e)
+   at System.Windows.Forms.Control.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533899924673" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_OpenOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void Btn_OpenOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.Uctl_SearchOrder.Btn_OpenOrder_Click(Object sender, EventArgs e)
+   at System.Windows.Forms.Control.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533899938073" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_OpenOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void Btn_OpenOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.Uctl_SearchOrder.Btn_OpenOrder_Click(Object sender, EventArgs e)
+   at System.Windows.Forms.Control.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1533899970540" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533899971623" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+Message: 	Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void InternalCreateDirectory(System.String, System.String, System.Object, Boolean) line 0 column 0 
+at  System.IO.DirectoryInfo InternalCreateDirectoryHelper(System.String, Boolean) line 0 column 0 
+at  System.String ValPath(System.String, Boolean) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   at System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   at ProStruktura.clsHelper.ValPath(String Path, Boolean CreatePath)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1533899982844" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533900001688" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_OpenOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void Btn_OpenOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.Uctl_SearchOrder.Btn_OpenOrder_Click(Object sender, EventArgs e)
+   at System.Windows.Forms.Control.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533900065422" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_OpenOrder_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void Btn_OpenOrder_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.Uctl_SearchOrder.Btn_OpenOrder_Click(Object sender, EventArgs e)
+   at System.Windows.Forms.Control.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533900078070" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	CreateReportingPDF
+Routine ermittelt Name: 	CreateReportingPDF
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void CreateReportingPDF(System.Collections.Generic.List`1[ProStruktura.modStructures+ReportingListDef]) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.CreateReportingPDF(List`1 ReportingList)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533900088155" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	CreateReportingPDF
+Routine ermittelt Name: 	CreateReportingPDF
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void CreateReportingPDF(System.Collections.Generic.List`1[ProStruktura.modStructures+ReportingListDef]) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.CreateReportingPDF(List`1 ReportingList)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1533900094474" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	GeneralErrorHandler
+Routine ermittelt Name: 	Btn_Reporting_ShowPDF_Click
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at  Void Btn_Reporting_ShowPDF_Click(System.Object, System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnClick(System.EventArgs) line 0 column 0 
+at  Void OnMouseUp(System.Windows.Forms.MouseEventArgs) line 0 column 0 
+at  Void WmMouseUp(System.Windows.Forms.Message ByRef, System.Windows.Forms.MouseButtons, Int32) line 0 column 0 
+at  Void WndProc(System.Windows.Forms.Message ByRef) line 0 column 0 
+at  IntPtr Callback(IntPtr, Int32, IntPtr, IntPtr) line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.Btn_Reporting_ShowPDF_Click(Object sender, EventArgs e)
+   at System.Windows.Forms.Control.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnClick(EventArgs e)
+   at DevComponents.DotNetBar.ButtonX.OnMouseUp(MouseEventArgs e)
+   at System.Windows.Forms.Control.WmMouseUp(Message&amp; m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message&amp; m)
+   at System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\pinzlmar" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>

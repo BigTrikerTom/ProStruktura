@@ -1,0 +1,246 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1523200002032" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="452" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523200006865" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="601" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523200624217" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="452" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523200626534" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft in der IDE.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="593" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200662395" level="INFO" thread="GUI-Thread"><log4j:message>Update: ProStruktura.exe wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="183" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666574" level="INFO" thread="GUI-Thread"><log4j:message>Update:    DevComponents.DotNetBar.Layout.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666611" level="INFO" thread="GUI-Thread"><log4j:message>Update:    DevComponents.DotNetBar.Schedule.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666651" level="INFO" thread="GUI-Thread"><log4j:message>Update:    DevComponents.DotNetBar.SuperGrid.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666691" level="INFO" thread="GUI-Thread"><log4j:message>Update:    DevComponents.DotNetBar2.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666728" level="INFO" thread="GUI-Thread"><log4j:message>Update:    DevComponents.Instrumentation.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666764" level="INFO" thread="GUI-Thread"><log4j:message>Update:    Humanizer.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666807" level="INFO" thread="GUI-Thread"><log4j:message>Update:    InputBoxAdv.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666845" level="INFO" thread="GUI-Thread"><log4j:message>Update:    iTextSharp.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666883" level="INFO" thread="GUI-Thread"><log4j:message>Update:    log4net.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666920" level="INFO" thread="GUI-Thread"><log4j:message>Update:    Mail.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666958" level="INFO" thread="GUI-Thread"><log4j:message>Update:    MySql.Data.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200666997" level="INFO" thread="GUI-Thread"><log4j:message>Update:    PdfiumViewer.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200667036" level="INFO" thread="GUI-Thread"><log4j:message>Update:    PdfSharp.Charting.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200667072" level="INFO" thread="GUI-Thread"><log4j:message>Update:    PdfSharp.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200667107" level="INFO" thread="GUI-Thread"><log4j:message>Update:    ProStruktura.pdb wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200669927" level="INFO" thread="GUI-Thread"><log4j:message>Update:    ShowMessage.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200669971" level="INFO" thread="GUI-Thread"><log4j:message>Update:    System.Buffers.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmUploadUpdate" timestamp="1523200670009" level="INFO" thread="GUI-Thread"><log4j:message>Update:    System.Threading.Tasks.Extensions.dll wird zum FTP hochgeladen.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="CSCVIL01W" /><log4j:data name="log4japp" value="ProStruktura.vshost.exe" /><log4j:data name="log4net:UserName" value="BUERO\stegert" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="CSCVIL01W" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmUploadUpdate" method="Button1_Click" file="F:\ProStruktura\frmUploadUpdate.vb" line="281" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523200900356" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="452" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523200904969" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="601" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523208816496" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="452" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523208821142" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="601" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523209860206" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="452" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1523209865897" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="601" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210042727" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	Btn_SaveUser_Click
+Routine ermittelt Name: 	SaveUserData
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Zeile: 	3454
+
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at F:\ProStruktura\frmMain.vb Void SaveUserData() line 3454 column 13 
+at F:\ProStruktura\frmMain.vb Void Btn_SaveUser_Click(System.Object, System.EventArgs) line 3793 column 13 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.SaveUserData() in F:\ProStruktura\frmMain.vb:line 3454
+   at ProStruktura.frmMain.Btn_SaveUser_Click(Object sender, EventArgs e) in F:\ProStruktura\frmMain.vb:line 3793
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210044218" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	Btn_SaveUser_Click
+Routine ermittelt Name: 	SaveUserData
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Zeile: 	3454
+
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at F:\ProStruktura\frmMain.vb Void SaveUserData() line 3454 column 13 
+at F:\ProStruktura\frmMain.vb Void Btn_SaveUser_Click(System.Object, System.EventArgs) line 3793 column 13 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.SaveUserData() in F:\ProStruktura\frmMain.vb:line 3454
+   at ProStruktura.frmMain.Btn_SaveUser_Click(Object sender, EventArgs e) in F:\ProStruktura\frmMain.vb:line 3793
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210115066" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Object reference not set to an instance of an object.
+Message: 	Object reference not set to an instance of an object.
+Routine übergeben: 	Btn_SaveUser_Click
+Routine ermittelt Name: 	SaveUserData
+Routine ermittelt Modul: 	ProStruktura.exe
+Quelle: 	ProStruktura
+Zusatzinformation: 	
+Zeile: 	3454
+
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Object reference not set to an instance of an object.
+============================================
+
+Message: 
+at F:\ProStruktura\frmMain.vb Void SaveUserData() line 3454 column 13 
+at F:\ProStruktura\frmMain.vb Void Btn_SaveUser_Click(System.Object, System.EventArgs) line 3793 column 13 
+
+============================================
+
+StackTrace: 
+   at ProStruktura.frmMain.SaveUserData() in F:\ProStruktura\frmMain.vb:line 3454
+   at ProStruktura.frmMain.Btn_SaveUser_Click(Object sender, EventArgs e) in F:\ProStruktura\frmMain.vb:line 3793
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210500503" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Conversion from string "" to type 'Double' is not valid.
+Message: 	Conversion from string "" to type 'Double' is not valid.
+Routine übergeben: 	Btn_SaveClose_Click
+Routine ermittelt Name: 	ToDouble
+Routine ermittelt Modul: 	Microsoft.VisualBasic.dll
+Quelle: 	Microsoft.VisualBasic
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	System.FormatException: Input string was not in a correct format.
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ParseDouble(String Value, NumberFormatInfo NumberFormat)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+--------------------------------------------
+
+Conversion from string "" to type 'Double' is not valid.
+============================================
+
+Message: 
+at  Double ToDouble(System.String, System.Globalization.NumberFormatInfo) line 0 column 0 
+at F:\ProStruktura\frmEditDirectedHours.vb Void Btn_SaveClose_Click(System.Object, System.EventArgs) line 397 column 13 
+
+============================================
+
+StackTrace: 
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+   at ProStruktura.frmEditDirectedHours.Btn_SaveClose_Click(Object sender, EventArgs e) in F:\ProStruktura\frmEditDirectedHours.vb:line 397
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210531989" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Conversion from string "" to type 'Double' is not valid.
+Message: 	Conversion from string "" to type 'Double' is not valid.
+Routine übergeben: 	Btn_SaveClose_Click
+Routine ermittelt Name: 	ToDouble
+Routine ermittelt Modul: 	Microsoft.VisualBasic.dll
+Quelle: 	Microsoft.VisualBasic
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	System.FormatException: Input string was not in a correct format.
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ParseDouble(String Value, NumberFormatInfo NumberFormat)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+--------------------------------------------
+
+Conversion from string "" to type 'Double' is not valid.
+============================================
+
+Message: 
+at  Double ToDouble(System.String, System.Globalization.NumberFormatInfo) line 0 column 0 
+at F:\ProStruktura\frmEditDirectedHours.vb Void Btn_SaveClose_Click(System.Object, System.EventArgs) line 397 column 13 
+
+============================================
+
+StackTrace: 
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+   at ProStruktura.frmEditDirectedHours.Btn_SaveClose_Click(Object sender, EventArgs e) in F:\ProStruktura\frmEditDirectedHours.vb:line 397
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210533389" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Conversion from string "" to type 'Double' is not valid.
+Message: 	Conversion from string "" to type 'Double' is not valid.
+Routine übergeben: 	Btn_SaveClose_Click
+Routine ermittelt Name: 	ToDouble
+Routine ermittelt Modul: 	Microsoft.VisualBasic.dll
+Quelle: 	Microsoft.VisualBasic
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	System.FormatException: Input string was not in a correct format.
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ParseDouble(String Value, NumberFormatInfo NumberFormat)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+--------------------------------------------
+
+Conversion from string "" to type 'Double' is not valid.
+============================================
+
+Message: 
+at  Double ToDouble(System.String, System.Globalization.NumberFormatInfo) line 0 column 0 
+at F:\ProStruktura\frmEditDirectedHours.vb Void Btn_SaveClose_Click(System.Object, System.EventArgs) line 397 column 13 
+
+============================================
+
+StackTrace: 
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+   at ProStruktura.frmEditDirectedHours.Btn_SaveClose_Click(Object sender, EventArgs e) in F:\ProStruktura\frmEditDirectedHours.vb:line 397
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1523210534310" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Conversion from string "" to type 'Double' is not valid.
+Message: 	Conversion from string "" to type 'Double' is not valid.
+Routine übergeben: 	Btn_SaveClose_Click
+Routine ermittelt Name: 	ToDouble
+Routine ermittelt Modul: 	Microsoft.VisualBasic.dll
+Quelle: 	Microsoft.VisualBasic
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	System.FormatException: Input string was not in a correct format.
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ParseDouble(String Value, NumberFormatInfo NumberFormat)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+--------------------------------------------
+
+Conversion from string "" to type 'Double' is not valid.
+============================================
+
+Message: 
+at  Double ToDouble(System.String, System.Globalization.NumberFormatInfo) line 0 column 0 
+at F:\ProStruktura\frmEditDirectedHours.vb Void Btn_SaveClose_Click(System.Object, System.EventArgs) line 397 column 13 
+
+============================================
+
+StackTrace: 
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToDouble(String Value, NumberFormatInfo NumberFormat)
+   at ProStruktura.frmEditDirectedHours.Btn_SaveClose_Click(Object sender, EventArgs e) in F:\ProStruktura\frmEditDirectedHours.vb:line 397
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="87" /></log4j:event>

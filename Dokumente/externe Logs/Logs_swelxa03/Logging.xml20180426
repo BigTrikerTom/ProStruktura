@@ -1,0 +1,47 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1524735163347" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524735167797" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="m3300t430" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="M3300T430\M3300" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="m3300t430" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524748122576" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\swelservice" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1524748124440" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/updater.EXE ==&gt; C:\Program Files (x86)\ConDrop_Updater\updater.exe</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\swelservice" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1524748124671" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/log4net.dll ==&gt; C:\Program Files (x86)\ConDrop_Updater\log4net.dll</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\swelservice" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1524748125033" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/MySql.Data.dll ==&gt; C:\Program Files (x86)\ConDrop_Updater\MySql.Data.dll</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\swelservice" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.modUpdater" timestamp="1524748125467" level="INFO" thread="GUI-Thread"><log4j:message>Updater-Update: Downloadhttp://autoupdater.bayernreich.de/updater/ShowMsg.dll ==&gt; C:\Program Files (x86)\ConDrop_Updater\ShowMsg.dll</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\swelservice" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.modUpdater" method="UpdaterCheck4Version" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524748130075" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\swelservice" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524748280508" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524748284960" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA07" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA07" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524748883607" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1524748885141" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+Message: 	Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+Routine übergeben: 	UpdaterCheck4Version
+Routine ermittelt Name: 	WinIOError
+Routine ermittelt Modul: 	mscorlib.dll
+Quelle: 	mscorlib
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Access to the path 'C:\Program Files (x86)\ConDrop_Updater\' is denied.
+============================================
+
+Message: 
+at  Void WinIOError(Int32, System.String) line 0 column 0 
+at  Void InternalCreateDirectory(System.String, System.String, System.Object, Boolean) line 0 column 0 
+at  System.IO.DirectoryInfo InternalCreateDirectoryHelper(System.String, Boolean) line 0 column 0 
+at  System.String ValPath(System.String, Boolean) line 0 column 0 
+at  Void UpdaterCheck4Version() line 0 column 0 
+
+============================================
+
+StackTrace: 
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   at System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   at ProStruktura.clsHelper.ValPath(String Path, Boolean CreatePath)
+   at ProStruktura.modUpdater.UpdaterCheck4Version()
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="" line="0" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1524748898441" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="SWELXA02" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="FELBMAYR\kubitpet" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="SWELXA02" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="" line="0" /></log4j:event>

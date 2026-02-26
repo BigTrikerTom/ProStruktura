@@ -1,0 +1,1651 @@
+<?xml version="1.0" encoding="utf-16"?>
+<DevTrackerData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SolutionTotalEditTime="PT3H15M2.1032071S" SolutionTotalViewTime="PT8H2M18.4384698S" SolutionTotalDebugTime="PT53M9.0566503S">
+  <FileVersion>
+    <Major>1</Major>
+    <Minor>0</Minor>
+  </FileVersion>
+  <SolutionFolder>F:\ProStruktura</SolutionFolder>
+  <SolutionCreattionDate>2019-11-14T11:24:22.7229334+01:00</SolutionCreattionDate>
+  <ProjectsCreatedDateList>
+    <ProjectCreated>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2018-08-22T19:55:20.6255652+02:00</CreatedDate>
+    </ProjectCreated>
+  </ProjectsCreatedDateList>
+  <SessionTimeList />
+  <LastSessionTimeList>
+    <DevTrackerDataItem ViewActiveTime="PT1M55.8875876S" EditActiveTime="PT13.4373436S">
+      <ModifiedDate>2020-03-31T17:40:45.3949391+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:40:12.6046964+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.1652164S" EditActiveTime="PT20.9280926S">
+      <ModifiedDate>2020-03-31T16:53:37.9662245+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckConnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:50:22.5096808+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT10.3570356S" EditActiveTime="PT35.7475744S">
+      <ModifiedDate>2020-03-31T17:23:44.7688867+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckLicense.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:50:50.6634959+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9.1429142S" EditActiveTime="PT5.2615261S">
+      <ModifiedDate>2020-03-31T17:23:44.7578856+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsDBconnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:51:28.4342726+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.6342633S" EditActiveTime="PT10.1230122S">
+      <ModifiedDate>2020-03-31T17:20:09.670379+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsFreeFile.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:18:14.5868718+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT42.7602756S" EditActiveTime="PT17.4837482S">
+      <ModifiedDate>2020-03-31T17:23:11.5425644+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:51:33.60879+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT8M53.9453892S" EditActiveTime="PT48.7308726S">
+      <ModifiedDate>2020-03-31T17:24:16.8480943+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsHelperLocal.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:51:48.2252515+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT31.9421939S" EditActiveTime="PT52.7072702S">
+      <ModifiedDate>2020-03-31T17:10:09.6013781+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsInvoke.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:52:38.685297+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.631263S" EditActiveTime="PT3M58.6498626S">
+      <ModifiedDate>2020-03-31T17:23:44.7798878+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsLoadLists.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:13:29.3223482+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT19.3979396S" EditActiveTime="PT1M18.2728265S">
+      <ModifiedDate>2020-03-31T17:20:09.6613781+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsSecure.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:18:45.5779706+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7.9457945S" EditActiveTime="PT5.8255825S">
+      <ModifiedDate>2020-03-31T16:58:59.3773624+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsSgcAddCell.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:58:45.6159864+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M4.5844542S" EditActiveTime="PT1M55.6485637S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2020-03-31T16:40:16.0880447+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT3M57.0106987S" EditActiveTime="PT1M10.9490942S">
+      <ModifiedDate>2020-03-31T17:10:09.610379+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:08:15.6169808+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M9.0298993S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmEditMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:44:53.0007332+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M47.7747758S" EditActiveTime="PT4.090409S">
+      <ModifiedDate>2020-03-31T17:23:44.7888887+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:53:43.8808159+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M1.5641528S" EditActiveTime="PT4M45.7845756S">
+      <ModifiedDate>2020-03-31T17:39:01.9015908+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Customer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:47:10.9405258+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17.1787177S" EditActiveTime="PT3.1793179S">
+      <ModifiedDate>2020-03-31T16:54:45.1139386+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_User.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:54:24.7619036+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT32.9692966S" EditActiveTime="PT2M37.3197304S">
+      <ModifiedDate>2020-03-31T17:30:03.8147875+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmSalesConfirmation.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:26:55.1849264+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M1.372136S" EditActiveTime="PT10.5600559S">
+      <ModifiedDate>2020-03-31T17:24:16.8340929+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\Modules\modUpdater.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:20:29.0413159+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+  </LastSessionTimeList>
+  <TotalTimeList>
+    <DevTrackerDataItem ViewActiveTime="PT2.6532653S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\App.config</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:24:00.6757303+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1H42M7.8943516S" EditActiveTime="PT4M41.5427154S">
+      <ModifiedDate>2020-03-31T17:40:45.3949391+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>9</EditedCount>
+      <ViewedCount>11</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:42:14.1493611+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9M55.1834222S" EditActiveTime="PT10M20.8302531S">
+      <ModifiedDate>2020-03-31T16:53:37.9662245+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>2</EditedCount>
+      <ViewedCount>3</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckConnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:16:18.923815+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT10.3570356S" EditActiveTime="PT35.7475744S">
+      <ModifiedDate>2020-03-31T17:23:44.7688867+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckLicense.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:50:50.6634959+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT8M20.4153004S" EditActiveTime="PT1M46.4904425S">
+      <ModifiedDate>2020-03-31T17:23:44.7578856+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>3</EditedCount>
+      <ViewedCount>4</ViewedCount>
+      <Item>F:\ProStruktura\clsDBconnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:01:41.1860641+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT31.7141711S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:28:29.1867792+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.6342633S" EditActiveTime="PT10.1230122S">
+      <ModifiedDate>2020-03-31T17:20:09.670379+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsFreeFile.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:18:14.5868718+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT18M44.0969244S" EditActiveTime="PT8M19.8853963S">
+      <ModifiedDate>2020-03-31T17:23:11.5425644+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>3</EditedCount>
+      <ViewedCount>6</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:43:23.8763331+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT14M49.5930043S" EditActiveTime="PT6M39.1045715S">
+      <ModifiedDate>2020-03-31T17:24:16.8480943+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>4</EditedCount>
+      <ViewedCount>4</ViewedCount>
+      <Item>F:\ProStruktura\clsHelperLocal.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:12:56.2217491+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT31.9421939S" EditActiveTime="PT52.7072702S">
+      <ModifiedDate>2020-03-31T17:10:09.6013781+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsInvoke.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:52:38.685297+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M6.2216215S" EditActiveTime="PT8M48.7508698S">
+      <ModifiedDate>2020-03-31T17:23:44.7798878+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>2</EditedCount>
+      <ViewedCount>2</ViewedCount>
+      <Item>F:\ProStruktura\clsLoadLists.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-12T20:10:44.0609368+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M15.4763068S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\Logger\clsLogger.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:02:22.2121663+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT19.3979396S" EditActiveTime="PT1M18.2728265S">
+      <ModifiedDate>2020-03-31T17:20:09.6613781+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsSecure.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:18:45.5779706+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7.9457945S" EditActiveTime="PT5.8255825S">
+      <ModifiedDate>2020-03-31T16:58:59.3773624+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsSgcAddCell.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:58:45.6159864+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT53M9.0566503S" EditActiveTime="PT1H38M48.6437899S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>4</EditedCount>
+      <ViewedCount>7</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2019-11-14T15:42:26.5025963+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT37.9617958S" EditActiveTime="PT25.2175215S">
+      <ModifiedDate>2019-11-14T16:58:19.3928868+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAbout.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T16:57:14.1303612+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1H42M1.9144007S" EditActiveTime="PT1H29M44.8624324S">
+      <ModifiedDate>2020-03-31T17:10:09.610379+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>4</EditedCount>
+      <ViewedCount>5</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:30:47.1329586+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT39M58.0062801S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>3</ViewedCount>
+      <Item>F:\ProStruktura\frmEditMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T11:24:22.7469358+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT49M21.5619556S" EditActiveTime="PT15M21.7663172S">
+      <ModifiedDate>2020-03-31T17:23:44.7888887+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>7</EditedCount>
+      <ViewedCount>11</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:38:08.9988485+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M4.7284722S" EditActiveTime="PT2M9.1409128S">
+      <ModifiedDate>2019-11-14T18:09:29.3158035+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>2</EditedCount>
+      <ViewedCount>2</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.Designer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:03:48.9807734+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT28M36.0362885S" EditActiveTime="PT13M51.8948156S">
+      <ModifiedDate>2019-11-15T04:11:06.7703475+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>3</EditedCount>
+      <ViewedCount>4</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:02:46.7145474+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M1.556152S" EditActiveTime="PT4M45.7845756S">
+      <ModifiedDate>2020-03-31T17:39:01.9015908+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Customer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:47:10.9405258+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M8.2838247S" EditActiveTime="PT29.6549652S">
+      <ModifiedDate>2019-11-14T19:42:53.9542583+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.Designer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T19:31:29.9098607+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT52M20.8775638S" EditActiveTime="PT14M40.1330045S">
+      <ModifiedDate>2019-12-11T15:18:00.7738161+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>4</EditedCount>
+      <ViewedCount>7</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T11:59:49.426606+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT3.3893389S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Start.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:37:51.8314242+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17.1787177S" EditActiveTime="PT3.1793179S">
+      <ModifiedDate>2020-03-31T16:54:45.1139386+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_User.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:54:24.7619036+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5.4525452S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmNewMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T16:58:14.0753551+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT28.238469S" EditActiveTime="PT8.5885758S">
+      <ModifiedDate>2019-11-14T17:06:48.4016279+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmPdfViewer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:06:11.6696116+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT32.9692966S" EditActiveTime="PT2M37.3197304S">
+      <ModifiedDate>2020-03-31T17:30:03.8147875+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmSalesConfirmation.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:26:55.1849264+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT42.3472343S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmSplash.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:42:47.2796738+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT47.3704691S" EditActiveTime="PT54.3774372S">
+      <ModifiedDate>2019-11-14T20:22:50.2188749+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>2</ViewedCount>
+      <Item>F:\ProStruktura\frmWait.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:09:16.7958727+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M33.4933448S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\MailLicense.xml</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:34:14.7951361+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT23M58.143388S" EditActiveTime="PT6M0.3420306S">
+      <ModifiedDate>2019-11-14T18:34:29.0257595+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>6</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:40:52.23017+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M1.372136S" EditActiveTime="PT10.5600559S">
+      <ModifiedDate>2020-03-31T17:24:16.8340929+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\Modules\modUpdater.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:20:29.0413159+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M20.338033S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\Resources.resx</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:29:40.9890526+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1.6961696S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\Uctl_SearchOrder.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:31:38.1497675+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+  </TotalTimeList>
+  <HistoryTimeList>
+    <DevTrackerDataItem ViewActiveTime="PT32.9692966S" EditActiveTime="PT2M37.3197304S">
+      <ModifiedDate>2020-03-31T17:30:03.8147875+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmSalesConfirmation.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:26:55.1849264+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M1.372136S" EditActiveTime="PT10.5600559S">
+      <ModifiedDate>2020-03-31T17:24:16.8340929+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\Modules\modUpdater.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:20:29.0413159+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT19.3979396S" EditActiveTime="PT1M18.2728265S">
+      <ModifiedDate>2020-03-31T17:20:09.6613781+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsSecure.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:18:45.5779706+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.6342633S" EditActiveTime="PT10.1230122S">
+      <ModifiedDate>2020-03-31T17:20:09.670379+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsFreeFile.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:18:14.5868718+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.631263S" EditActiveTime="PT3M58.6498626S">
+      <ModifiedDate>2020-03-31T17:23:44.7798878+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsLoadLists.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:13:29.3223482+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT3M57.0106987S" EditActiveTime="PT1M10.9490942S">
+      <ModifiedDate>2020-03-31T17:10:09.610379+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T17:08:15.6169808+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7.9457945S" EditActiveTime="PT5.8255825S">
+      <ModifiedDate>2020-03-31T16:58:59.3773624+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsSgcAddCell.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:58:45.6159864+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17.1787177S" EditActiveTime="PT3.1793179S">
+      <ModifiedDate>2020-03-31T16:54:45.1139386+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_User.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:54:24.7619036+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M47.7747758S" EditActiveTime="PT4.090409S">
+      <ModifiedDate>2020-03-31T17:23:44.7888887+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:53:43.8808159+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT31.9421939S" EditActiveTime="PT52.7072702S">
+      <ModifiedDate>2020-03-31T17:10:09.6013781+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsInvoke.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:52:38.685297+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT8M53.9453892S" EditActiveTime="PT48.7308726S">
+      <ModifiedDate>2020-03-31T17:24:16.8480943+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsHelperLocal.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:51:48.2252515+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT42.7602756S" EditActiveTime="PT17.4837482S">
+      <ModifiedDate>2020-03-31T17:23:11.5425644+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:51:33.60879+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9.1429142S" EditActiveTime="PT5.2615261S">
+      <ModifiedDate>2020-03-31T17:23:44.7578856+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsDBconnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:51:28.4342726+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT10.3570356S" EditActiveTime="PT35.7475744S">
+      <ModifiedDate>2020-03-31T17:23:44.7688867+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckLicense.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:50:50.6634959+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.1652164S" EditActiveTime="PT20.9280926S">
+      <ModifiedDate>2020-03-31T16:53:37.9662245+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckConnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:50:22.5096808+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M1.5571521S" EditActiveTime="PT4M45.7845756S">
+      <ModifiedDate>2020-03-31T17:39:01.9015908+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Customer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:47:10.9405258+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M9.0298993S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmEditMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:44:53.0007332+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M4.5844542S" EditActiveTime="PT1M55.6485637S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2020-03-31T16:40:16.0880447+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M55.8875876S" EditActiveTime="PT13.4373436S">
+      <ModifiedDate>2020-03-31T17:40:45.3949391+02:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-03-31T16:40:12.6046964+02:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6.1786178S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-21T16:05:18.6445075+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5M41.4311397S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckConnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-21T15:59:11.452792+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT49.6379633S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-21T15:58:56.311278+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M45.6585642S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-17T16:25:27.8835868+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2.0772077S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-12T20:30:55.5970783+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT53.5903585S" EditActiveTime="PT4M50.1010072S">
+      <ModifiedDate>2020-02-12T20:23:15.7560988+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsLoadLists.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-12T20:10:44.0609368+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT11.2741273S" EditActiveTime="PT22.4232421S">
+      <ModifiedDate>2020-02-12T19:53:20.9926404+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-12T19:52:47.3582773+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17M16.2976194S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2020-02-12T19:51:19.5885012+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9M38.9548897S" EditActiveTime="PT11.6491648S">
+      <ModifiedDate>2020-02-12T20:49:55.5090581+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-12T19:50:58.7184144+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT53M32.2481927S" EditActiveTime="PT12M12.2112138S">
+      <ModifiedDate>2020-02-12T20:46:38.2503342+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-02-12T16:44:24.7421287+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT8M45.9045852S" EditActiveTime="PT0.020002S">
+      <ModifiedDate>2020-01-16T23:00:01.724151+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-16T23:00:01.6721458+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT55.7415736S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-16T22:59:51.873166+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5.9615961S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-13T19:56:32.7301354+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1.1061106S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-13T19:21:39.9728806+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9M53.7683709S" EditActiveTime="PT13M44.2984216S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2020-01-13T16:59:16.1104529+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT32M20.8190625S" EditActiveTime="PT1H9M24.5194103S">
+      <ModifiedDate>2020-01-13T19:54:52.1550789+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-13T16:19:20.2748933+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17M18.7618658S" EditActiveTime="PT4.5634563S">
+      <ModifiedDate>2020-01-13T19:57:07.9736594+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-13T16:17:10.5639235+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M32.5100248S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2020-01-12T23:52:47.7310052+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT3.3893389S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Start.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:37:51.8314242+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT11M16.097873S" EditActiveTime="PT6M57.1827141S">
+      <ModifiedDate>2020-01-12T23:44:19.2231595+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAdminMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:30:47.1329586+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M1.8571845S" EditActiveTime="PT6.3926392S">
+      <ModifiedDate>2020-01-12T23:38:37.4479854+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:30:14.9017358+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT3.6463646S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsDBconnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:30:11.2543711+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT0.7910791S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:30:10.5523009+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT12.4162415S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:30:01.0683526+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT8M2.9350784S" EditActiveTime="PT3.4523452S">
+      <ModifiedDate>2020-01-12T23:50:00.1402478+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2020-01-12T23:29:58.9061364+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT47.366S" EditActiveTime="PT1M32.064S">
+      <ModifiedDate>2019-12-17T18:40:28.0443628+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsDBconnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-17T18:38:09.8253628+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT16.937S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-17T18:37:50.2963628+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT57.599S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-17T18:36:07.1083628+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M21.631S" EditActiveTime="PT1M28.511S">
+      <ModifiedDate>2019-12-17T18:37:19.1233628+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-17T18:33:44.4423628+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M41.958S" EditActiveTime="PT9.694S">
+      <ModifiedDate>2019-12-17T18:40:59.7423628+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-17T18:33:40.1533628+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1.5961596S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmWait.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-11T15:32:20.0797381+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2.2512251S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-11T15:26:07.6244963+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT30.3090306S" EditActiveTime="PT42.2772273S">
+      <ModifiedDate>2019-12-11T15:26:44.0771412+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsHelperLocal.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-11T15:23:38.8456199+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5M16.2776246S" EditActiveTime="PT1M52.2002189S">
+      <ModifiedDate>2019-12-11T15:26:44.0861421+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-11T15:19:09.449683+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M46.1326086S" EditActiveTime="PT2M43.8183802S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2019-12-11T15:03:41.0828556+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9M6.4506396S" EditActiveTime="PT7.5437543S">
+      <ModifiedDate>2019-12-11T15:33:47.1894482+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-11T15:00:35.7963288+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT9M6.1916137S" EditActiveTime="PT6M16.4866449S">
+      <ModifiedDate>2019-12-11T15:18:00.7738161+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-11T14:57:27.7285239+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M0.5630521S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-10T16:32:51.021392+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT10M12.6722611S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-10T16:32:42.6025502+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2M30.1010086S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-10T16:30:12.5095424+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT0.3860386S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-12-10T16:30:12.1225037+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M33.4933448S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\MailLicense.xml</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:34:14.7951361+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT2.6532653S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\App.config</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:24:00.6757303+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT19.2589257S" EditActiveTime="PT26.9996997S">
+      <ModifiedDate>2019-11-15T04:17:39.7206386+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsHelperLocal.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:13:58.1094797+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT56.0066001S" EditActiveTime="PT1M19.5299522S">
+      <ModifiedDate>2019-11-15T04:11:06.7623467+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:08:15.5632285+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT37.5747571S" EditActiveTime="PT37.3007297S">
+      <ModifiedDate>2019-11-15T04:11:06.7703475+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:07:46.5363261+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT30.3200317S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:07:21.6348362+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5M10.3900359S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2019-11-15T04:04:11.2798026+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT24M19.3760239S" EditActiveTime="PT3M36.0511362S">
+      <ModifiedDate>2019-11-15T05:03:14.0506254+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T04:04:04.5041251+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT18M58.0688437S" EditActiveTime="PT10M7.6727612S">
+      <ModifiedDate>2019-11-15T04:22:59.8246458+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-15T03:58:57.9244702+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT11M8.9643153S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T21:10:40.5714748+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT11M7.6928082S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T21:09:36.1254748+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M5.5967884S" EditActiveTime="PT1M37.4547445S">
+      <ModifiedDate>2019-11-14T22:42:42.7900622+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T21:09:23.3104748+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT6M8.2838247S" EditActiveTime="PT29.6549652S">
+      <ModifiedDate>2019-11-14T19:42:53.9542583+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.Designer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T19:31:29.9098607+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT31.7141711S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:28:29.1867792+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1.0711071S" EditActiveTime="PT22.2072205S">
+      <ModifiedDate>2019-11-14T18:09:29.3158035+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.Designer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:03:48.9807734+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT15M16.2862759S" EditActiveTime="PT10M55.7532032S">
+      <ModifiedDate>2019-11-14T20:49:07.6846057+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:02:46.7145474+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M3.6573651S" EditActiveTime="PT1M46.9336923S">
+      <ModifiedDate>2019-11-14T18:06:29.4488186+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.designer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T18:02:15.4704233+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M34.4834474S" EditActiveTime="PT2M18.8408827S">
+      <ModifiedDate>2019-11-14T18:08:18.4347161+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMainError.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:59:49.3288106+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT4M1.5870661S" EditActiveTime="PT9M59.9021605S">
+      <ModifiedDate>2019-11-14T20:37:12.4790923+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsCheckConnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:16:18.923815+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5M6.0796588S" EditActiveTime="PT4M41.0967719S">
+      <ModifiedDate>2019-11-14T20:49:07.6736046+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsHelperLocal.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:12:56.2217491+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT45.7743095S" EditActiveTime="PT54.3774372S">
+      <ModifiedDate>2019-11-14T20:22:50.2188749+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmWait.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:09:16.7958727+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT28.238469S" EditActiveTime="PT8.5885758S">
+      <ModifiedDate>2019-11-14T17:06:48.4016279+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmPdfViewer.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:06:11.6696116+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M15.4763068S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\Logger\clsLogger.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:02:22.2121663+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M20.2600216S" EditActiveTime="PT9.1649164S">
+      <ModifiedDate>2019-11-14T18:25:28.406703+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\clsDBconnect.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T17:01:41.1860641+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT5.4525452S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmNewMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T16:58:14.0753551+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT37.9617958S" EditActiveTime="PT25.2175215S">
+      <ModifiedDate>2019-11-14T16:58:19.3928868+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmAbout.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T16:57:14.1303612+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT17M26.3728463S" EditActiveTime="PT7M39.978406S">
+      <ModifiedDate>2019-11-14T17:10:36.6458395+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\++++ Code Share\classes\clsHelper.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:43:23.8763331+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT42.3472343S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmSplash.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:42:47.2796738+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M25.3735365S" EditActiveTime="PT1H20M24.8784244S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>Debug Mode</Item>
+      <ItemType>DebugModeItem</ItemType>
+      <ProjectName />
+      <CreatedDate>2019-11-14T15:42:26.5025963+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M8.3213278S" EditActiveTime="PT15.131513S">
+      <ModifiedDate>2019-11-14T21:01:01.5519853+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\AssemblyInfo.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:42:14.1493611+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT16M16.7532536S" EditActiveTime="PT6M0.3420306S">
+      <ModifiedDate>2019-11-14T18:34:29.0257595+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\modMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:40:52.23017+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT16M21.6164186S" EditActiveTime="PT7M3.5733531S">
+      <ModifiedDate>2019-11-14T20:49:07.7246097+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:39:28.651813+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT11M43.8560923S" EditActiveTime="PT5.4445444S">
+      <ModifiedDate>2019-11-14T18:09:29.3518071+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMain.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:38:08.9988485+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1.6961696S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\Uctl_SearchOrder.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:31:38.1497675+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT7M15.5515508S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmEditMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:31:01.3300859+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT1M20.338033S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\My Project\Resources.resx</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T15:29:40.9890526+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT14M34.3764289S" EditActiveTime="PT0.5430543S">
+      <ModifiedDate>2019-11-14T12:04:23.3429949+01:00</ModifiedDate>
+      <ModifiedBy>stegert</ModifiedBy>
+      <EditedCount>1</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmMDI_Settings.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T11:59:49.426606+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+    <DevTrackerDataItem ViewActiveTime="PT26M33.4258301S" EditActiveTime="PT0S">
+      <ModifiedDate>0001-01-01T00:00:00</ModifiedDate>
+      <EditedCount>0</EditedCount>
+      <ViewedCount>1</ViewedCount>
+      <Item>F:\ProStruktura\frmEditMaterial.vb</Item>
+      <ItemType>ProjectItem</ItemType>
+      <ProjectName>F:\ProStruktura\ProStruktura.vbproj</ProjectName>
+      <CreatedDate>2019-11-14T11:24:22.7469358+01:00</CreatedDate>
+      <ViewedBy>stegert</ViewedBy>
+    </DevTrackerDataItem>
+  </HistoryTimeList>
+</DevTrackerData>

@@ -1,0 +1,35 @@
+﻿<log4j:event logger="ProStruktura.frmMain" timestamp="1520873391076" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="301" /></log4j:event>
+<log4j:event logger="ProStruktura.clsError" timestamp="1520873395328" level="ERROR" thread="GUI-Thread"><log4j:message>Fehler: Could not find specified column in results: customer_name
+Message: 	Could not find specified column in results: customer_name
+Routine übergeben: 	LoadOrderList
+Routine ermittelt Name: 	GetOrdinal
+Routine ermittelt Modul: 	MySql.Data.dll
+Quelle: 	MySql.Data
+Zusatzinformation: 	
+Internetverbindung: 	aufgebaut
+
+
+==========
+
+
+Fehlermeldung: 	
+--------------------------------------------
+
+Could not find specified column in results: customer_name
+============================================
+
+Message: 
+at  Int32 GetOrdinal(System.String) line 0 column 0 
+at  System.Object get_Item(System.String) line 0 column 0 
+at F:\ProStruktura\clsLoadLists.vb Void LoadOrderList(System.Collections.Generic.List`1[DevComponents.DotNetBar.Controls.ComboBoxEx]) line 749 column 29 
+
+============================================
+
+StackTrace: 
+   at MySql.Data.MySqlClient.ResultSet.GetOrdinal(String name)
+   at MySql.Data.MySqlClient.MySqlDataReader.get_Item(String name)
+   at ProStruktura.clsLoadLists.LoadOrderList(List`1 cbl) in F:\ProStruktura\clsLoadLists.vb:line 749
+</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.clsError" method="HandleErrorCatch" file="F:\++++ Code Share\classes\clsError.vb" line="86" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1520873414234" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="431" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1520883178208" level="INFO" thread="GUI-Thread"><log4j:message>Application ProStruktura Start</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="301" /></log4j:event>
+<log4j:event logger="ProStruktura.frmMain" timestamp="1520883182858" level="INFO" thread="GUI-Thread"><log4j:message>Application läuft als Anwendung.</log4j:message><log4j:properties><log4j:data name="log4jmachinename" value="GSEGI02S" /><log4j:data name="log4japp" value="ProStruktura.exe" /><log4j:data name="log4net:UserName" value="BUERO\supervisor" /><log4j:data name="log4net:Identity" value="" /><log4j:data name="log4net:HostName" value="GSEGI02S" /></log4j:properties><log4j:locationInfo class="ProStruktura.frmMain" method="frmMain_Load" file="F:\ProStruktura\frmMain.vb" line="431" /></log4j:event>

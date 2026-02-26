@@ -1,0 +1,3 @@
+23541: Die Konfigurationsdatei <APP>.exe.config konnte nicht bearbeitet werden.
+24221: DB-Check zu Programmstart: Es besteht keine Verbindung zur Datenbank!
+24234: Die Settings-Tabelle (<prefix>_settings) konnte nicht zugeordnet werden!

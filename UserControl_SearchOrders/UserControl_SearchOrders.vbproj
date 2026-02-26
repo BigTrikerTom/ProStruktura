@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F6761A81-449B-4721-B518-6CE9B23D6F4C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Sub Main</StartupObject>
+    <RootNamespace>UserControl_SearchOrders</RootNamespace>
+    <AssemblyName>UserControl_SearchOrders</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <AssemblyVersion>1.2024.289.4</AssemblyVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>UserControl_SearchOrders.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>UserControl_SearchOrders.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>On</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevComponents.DotNetBar2, Version=14.1.0.21, Culture=neutral, PublicKeyToken=7eb7c3a35b91de04, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\DotNetBar for Windows Forms\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Uctl_SearchOrder.Designer.vb">
+      <DependentUpon>Uctl_SearchOrder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Uctl_SearchOrder.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\+++ eigene DLLs\TimeShare Error\TimeShare Error.vbproj">
+      <Project>{e192f346-026e-4acb-bd3d-670934f97602}</Project>
+      <Name>TimeShare Error</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\+++ eigene DLLs\TimeShare Helper\TimeShare Helper.vbproj">
+      <Project>{d9149106-bcb9-4c54-891c-3181fdb37e03}</Project>
+      <Name>TimeShare Helper</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\add_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\add_left_19.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Advent_02-images_4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\arrow_down_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\arrow_down_red_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\arrow_up_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\arrow_up_green_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\attachment_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\attachment_plus_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Auftrag_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\calendar_today.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\cancel_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\ChartType_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\check_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\checkbox_13.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\checkbox_leer_13.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\close16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\color_picker.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\copy_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\customer_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\database_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\database_check_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\database_copy_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\document_add_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\door_out_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\edit_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\email_blank_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\employee_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\EmptyLogo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\eraser_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\exit_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\exit_32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\exit_36.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\exit_48.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\exit_gn_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\export_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\eye_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\eye_16_closed.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\eyes.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\fast_backward_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\fast_forward_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\felbermayr_100.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\felbermayr_120.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\felbermayr_150.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\felbermayr_85.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\FitBest_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\FitHeight_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\FitWidth_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\go_backward_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\go_forward_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\help_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\history_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\home_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\home_32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\info.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\key_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\key_enter_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\label_blue_new_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Login_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\login_36.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\login_48.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Logout_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\MailMergeStartEnvelopes_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\maintenance_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\material_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\minus_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\ms_excel_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\MSO2010_SortDialogClassic.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\MSO2010_SortDown.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\new.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\no_avatar.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\open_folder_yellow_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\order_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\pdf_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Person_Undefined.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Person_Undefined_150.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\plus_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\printer_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\process_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\ProStruktura_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\refresh_blue_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\reports_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\reset_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\save_blue_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\scanner_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\search2_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\settings_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\system_software_update_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\timeshare_Logo_120.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\timeshare_Logo_85.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\timeshare_Logo_klein.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\tools_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Traffic_green.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Traffic_red.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Traffic_yellow.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\trash_full_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\update_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\user_group_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\users_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\work\Tooltip_Emailadresse.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\work\Tooltip_Telefonnummer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\work\user_other_48.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_blue_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search2_16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_16.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
